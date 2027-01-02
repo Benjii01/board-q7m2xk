@@ -1,0 +1,4821 @@
+{
+ "generated_at": "2027-01-02T15:20:48+00:00",
+ "queue_opens_minutes_before": 30,
+ "priority": [
+  {
+   "artist": "Motherdisco: The 5th Anniversary",
+   "date": "2027-01-30",
+   "venue": "Brooklyn Steel",
+   "city": "Brooklyn",
+   "state": "NY",
+   "url": "https://www.axs.com/events/1751808/motherdisco-the-5th-anniversary-tickets",
+   "seller": "AXS",
+   "sale_start": "2027-01-04T17:00:00+00:00",
+   "coming_soon": false,
+   "just_announced": false,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "sales": [
+    {
+     "start": "2027-01-04T17:00:00+00:00",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_labels": [
+    "Public on-sale"
+   ],
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/12589-0-0-1-ga_withstage.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Moi dix Mois",
+   "date": "2027-12-02",
+   "venue": "Webster Hall",
+   "city": "New York",
+   "state": "NY",
+   "url": "https://www.axs.com/events/1752725/moi-dix-mois-tickets",
+   "seller": "AXS",
+   "sale_start": "2027-01-18T19:00:00+00:00",
+   "coming_soon": false,
+   "just_announced": false,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "sales": [
+    {
+     "start": "2027-01-18T19:00:00+00:00",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_labels": [
+    "Public on-sale"
+   ],
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "",
+   "venue_chart_page": "",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Moi dix Mois",
+   "date": "2027-12-04",
+   "venue": "Fonda Theatre",
+   "city": "Los Angeles",
+   "state": "CA",
+   "url": "https://www.axs.com/events/1749469/moi-dix-mois-tickets",
+   "seller": "AXS",
+   "sale_start": "2027-01-18T19:00:00+00:00",
+   "coming_soon": false,
+   "just_announced": false,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "sales": [
+    {
+     "start": "2027-01-18T19:00:00+00:00",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_labels": [
+    "Public on-sale"
+   ],
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "",
+   "venue_chart_page": "",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Bon Jovi",
+   "date": "2027-07-17",
+   "venue": "Nationals Park",
+   "city": "Washington",
+   "state": "DC",
+   "url": "",
+   "seller": "SeatGeek",
+   "sales": [
+    {
+     "start": "2027-01-27T13:00:00Z",
+     "labels": [
+      "Fan Club Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-27T15:00:00Z",
+     "labels": [
+      "Artist Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-28T15:00:00Z",
+     "labels": [
+      "Sirius XM Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-29T15:00:00Z",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_start": "2027-01-27T13:00:00Z",
+   "sale_labels": [
+    "Fan Club Presale"
+   ],
+   "sale_from_tm": true,
+   "tm_sale": "2027-01-27T13:00:00Z",
+   "score": 60,
+   "tour_status": "added",
+   "seatmap": "",
+   "ticket_limit": "There is an overall 8 ticket limit for this event.",
+   "limit_n": 8,
+   "face_min": null,
+   "face_max": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/1/VenueMaps/5597-560-3-0-NationalsParkWashingtonNationals.png",
+   "venue_chart_page": "https://www.mlb.com/nationals/tickets/premium",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Bon Jovi",
+   "date": "2027-07-31",
+   "venue": "Nissan Stadium",
+   "city": "Nashville",
+   "state": "TN",
+   "url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-2027-07-31-6-30-pm/concert/18867397",
+   "seller": "SeatGeek",
+   "sales": [
+    {
+     "start": "2027-01-27T14:00:00Z",
+     "labels": [
+      "Fan Club Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-27T16:00:00Z",
+     "labels": [
+      "Artist Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-28T16:00:00Z",
+     "labels": [
+      "Live Nation Presale",
+      "Sirius XM Presale"
+     ],
+     "estimated": false
+    },
+    {
+     "start": "2027-01-29T16:00:00Z",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_start": "2027-01-27T14:00:00Z",
+   "sale_labels": [
+    "Fan Club Presale"
+   ],
+   "sale_from_tm": true,
+   "tm_sale": "2027-01-27T13:00:00Z",
+   "score": 60,
+   "tour_status": "added",
+   "seatmap": "",
+   "ticket_limit": "",
+   "limit_n": null,
+   "face_min": null,
+   "face_max": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://nissanstadium.com/wp-content/uploads/seatgeek.png",
+   "venue_chart_page": "https://nissanstadium.com/maps/",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Rachel Chinouriri",
+   "date": "2027-04-20",
+   "venue": "Ogden Theatre",
+   "city": "Denver",
+   "state": "CO",
+   "url": "https://www.axs.com/events/1753282/rachel-chinouriri-tickets",
+   "seller": "AXS",
+   "sale_start": "2027-01-29T17:00:00+00:00",
+   "coming_soon": false,
+   "just_announced": false,
+   "tm_sale": null,
+   "score": 30,
+   "tour_status": null,
+   "sales": [
+    {
+     "start": "2027-01-29T17:00:00+00:00",
+     "labels": [
+      "Public on-sale"
+     ],
+     "estimated": false
+    }
+   ],
+   "sale_labels": [
+    "Public on-sale"
+   ],
+   "listeners": 3200000,
+   "spotify_url": "https://open.spotify.com/artist/4wrzxtBZw20ufDstKyTnnP",
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "",
+   "venue_chart_page": "",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Jimmy Carr: Killing Jokes",
+   "date": "2027-01-02",
+   "venue": "Ryman Auditorium",
+   "city": "Nashville",
+   "state": "TN",
+   "url": "",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": true,
+   "added_at": "2027-01-02T06:19:08.183160+00:00",
+   "venue_chart": "",
+   "venue_chart_page": "https://www.ryman.com/plan-your-visit/seating-charts",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Los Angeles Sparks vs Portland Fire",
+   "date": "2027-01-02",
+   "venue": "Crypto.com Arena",
+   "city": "Los Angeles",
+   "state": "CA",
+   "url": "https://www.axs.com/events/1738383/la-sparks-vs-portland-fire-tickets?skin=crypto&utm_source=cryptocomarena&utm_medium=website&utm_campaign=CA_Sparks_27",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": "2026-12-31T09:27:31.111129+00:00",
+   "venue_chart": "https://mapsapi.tmol.io/maps/geometry/3/event/2C00650CC3460E0F/staticImage?type=png&systemId=HOST",
+   "venue_chart_page": "https://www.cryptoarena.com/premiumhospitality/3d-digital-venue-map/",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Disney On Ice",
+   "date": "2027-01-02",
+   "venue": "PeoplesBank Arena",
+   "city": "Hartford",
+   "state": "CT",
+   "url": "https://www.axs.com/series/33808/disney-on-ice-presents-magic-of-family-tickets?skin=peoplesbankarena",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": true,
+   "added_at": "2027-01-02T06:19:08.183160+00:00",
+   "venue_chart": "https://www.peoplesbankarena.com/assets/img/general-concert-seating-map-15ccec273a.png",
+   "venue_chart_page": "https://www.peoplesbankarena.com/seating",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "F1rst Wrestling presents WREMIX",
+   "date": "2027-01-10",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1719969/f1rst-wrestling-presents-wremix-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "",
+   "date": "2027-01-22",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1587656/-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": true,
+   "added_at": "2027-01-01T06:56:40.021621+00:00",
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Benny Everett and the Best Intentions",
+   "date": "2027-01-23",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1716966/benny-everett-and-the-best-intentions-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Terrapin Stallion",
+   "date": "2027-01-28",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1721516/terrapin-stallion-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "The TRL Party",
+   "date": "2027-01-29",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1727315/the-trl-party-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Yacht Rock Winter Beach Party",
+   "date": "2027-01-30",
+   "venue": "The State Room",
+   "city": "Salt Lake City",
+   "state": "",
+   "url": "https://www.axs.com/events/1735684/yacht-rock-winter-beach-party-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/8878-0-0-1-GAStage.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "BabyTron",
+   "date": "2027-01-31",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1705103/babytron-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": 20,
+   "tour_status": null,
+   "listeners": 2100000,
+   "spotify_url": "https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk",
+   "just_added": false,
+   "added_at": "2026-12-29T02:58:12.607681+00:00",
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Little River Band",
+   "date": "2027-02-02",
+   "venue": "Masonic Temple Theatre",
+   "city": "Detroit",
+   "state": "",
+   "url": "https://www.axs.com/events/1627948/the-marshall-tucker-band-little-river-band-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "tm_sale": null,
+   "score": 20,
+   "listeners": 2300000,
+   "spotify_url": "https://open.spotify.com/artist/6clbbhnIqpHnqxwtOWcilg",
+   "tour_status": "added",
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/maps/1018-1-1-main.gif",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "The Marshall Tucker Band",
+   "date": "2027-02-02",
+   "venue": "Masonic Temple Theatre",
+   "city": "Detroit",
+   "state": "",
+   "url": "https://www.axs.com/events/1627948/the-marshall-tucker-band-little-river-band-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "tm_sale": null,
+   "score": 30,
+   "listeners": 3900000,
+   "spotify_url": "https://open.spotify.com/artist/59QxeZBL6k9L4oJBGSyukd",
+   "tour_status": "added",
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/maps/1018-1-1-main.gif",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "MOJO BROOKZZ OUTTA POCKET",
+   "date": "2027-02-12",
+   "venue": "Resorts World Theatre",
+   "city": "Las Vegas",
+   "state": "",
+   "url": "https://www.axs.com/events/1663116/mojo-brookzz-outta-pocket-tour-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "",
+   "venue_chart_page": "",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Quail P",
+   "date": "2027-02-13",
+   "venue": "First Avenue",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1734594/quail-p-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/561-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Quail P",
+   "date": "2027-02-13",
+   "venue": "Fine Line",
+   "city": "Minneapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1734594/quail-p-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/maps/557-1-1-main.gif",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Snail Mail",
+   "date": "2027-02-15",
+   "venue": "The Sinclair",
+   "city": "Cambridge",
+   "state": "",
+   "url": "",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "tm_sale": null,
+   "score": 0,
+   "listeners": 258000,
+   "spotify_url": "https://open.spotify.com/artist/4QkSD9TRUnMtI8Fq1jXJJe",
+   "tour_status": "added",
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/9158-0-0-1-GAStage71229.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Die Laughing Presents: \"The Newly Dead Game 2\" - Comedy Murder Mystery",
+   "date": "2027-03-04",
+   "venue": "Rams Head On Stage",
+   "city": "Annapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1758837/die-laughing-presents-the-newly-dead-game-2-comedy-murder-mystery-tickets?skin=ramsheadonstage",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://www.ramsheadonstage.com/assets/img/RHOS_seat-map_2000x842-b8a86a262a.jpg",
+   "venue_chart_page": "https://www.ramsheadonstage.com/visit/seat-map",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Sawyer Brown",
+   "date": "2027-03-13",
+   "venue": "Billy Bob's",
+   "city": "Fort Worth",
+   "state": "",
+   "url": "https://www.axs.com/events/1753096/sawyer-brown-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": 20,
+   "tour_status": null,
+   "listeners": 1200000,
+   "spotify_url": "https://open.spotify.com/artist/50hFWG3MaUUX5phNrrVc97",
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/2/VenueMaps/184-0-0-1-BillyBobsTexas70956.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "The Phil Collins Experience (Matinee)",
+   "date": "2027-04-04",
+   "venue": "Rams Head On Stage",
+   "city": "Annapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1758830/the-phil-collins-experience-matinee-tickets?skin=ramsheadonstage",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://www.ramsheadonstage.com/assets/img/RHOS_seat-map_2000x842-b8a86a262a.jpg",
+   "venue_chart_page": "https://www.ramsheadonstage.com/visit/seat-map",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Barry Can't Swim",
+   "date": "2027-04-14",
+   "venue": "Red Rocks Amphitheatre",
+   "city": "Morrison",
+   "state": "CO",
+   "url": "https://www.axs.com/events/1700595/barry-can-t-swim-tickets",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": "2026-12-29T12:34:44.251584+00:00",
+   "venue_chart": "https://content.resale.ticketmaster.com/graphics/TMResale/1/VenueMaps/1398-7553-2-0-RedRockAmphitheatre83217.png",
+   "venue_chart_page": "",
+   "venue_chart_tm": true
+  },
+  {
+   "artist": "Speidel, Goodrich, Goggin & Lille (SGGL)",
+   "date": "2027-05-08",
+   "venue": "Rams Head On Stage",
+   "city": "Annapolis",
+   "state": "",
+   "url": "https://www.axs.com/events/1758834/speidel-goodrich-goggin-lille-sggl-tickets?skin=ramsheadonstage",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "https://www.ramsheadonstage.com/assets/img/RHOS_seat-map_2000x842-b8a86a262a.jpg",
+   "venue_chart_page": "https://www.ramsheadonstage.com/visit/seat-map",
+   "venue_chart_tm": false
+  },
+  {
+   "artist": "Sunday Mornin' Country",
+   "date": "2027-06-13",
+   "venue": "Ryman Auditorium",
+   "city": "Nashville",
+   "state": "TN",
+   "url": "",
+   "seller": "AXS",
+   "sale_start": null,
+   "coming_soon": true,
+   "just_announced": true,
+   "tm_sale": null,
+   "score": null,
+   "tour_status": null,
+   "just_added": false,
+   "added_at": null,
+   "venue_chart": "",
+   "venue_chart_page": "https://www.ryman.com/plan-your-visit/seating-charts",
+   "venue_chart_tm": false
+  }
+ ],
+ "tours": [
+  {
+   "artist": "Jazmin Ghent",
+   "artist_id": "K8vZ9179zOV",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "1AvbZ__Gkw3LeyB",
+     "name": "Jazmin Ghent",
+     "artist": "Jazmin Ghent",
+     "artist_id": "K8vZ9179zOV",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-05",
+     "time": "19:30:00",
+     "venue": "Ludlow Garage Cincinnati",
+     "city": "Cincinnati",
+     "state": "OH",
+     "url": "https://www.ticketmaster.com/jazmin-ghent-cincinnati-ohio-02-05-2027/event/1600659C927C2E7A",
+     "public_start": "2027-01-02T15:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/1600659C927C2E7A/staticImage?type=png&systemId=HOST",
+     "genre": "Jazz",
+     "ticket_limit": "There is a 10 ticket limit for this event.",
+     "limit_n": 10,
+     "please_note": "Bag Policy: No Backpacks permitted. Clear bags at or under 12\" x 12\" x 6\" permitted. Small clutches at or under 6\" x 9\" permitted and do not need to be clear.",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-02T15:00:00Z",
+     "shows": [
+      "1AvbZ__Gkw3LeyB"
+     ]
+    }
+   ],
+   "next_start": "2027-01-02T15:00:00Z",
+   "score": 0,
+   "reasons": [
+    "183 Deezer fans"
+   ],
+   "deezer_fans": 183,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "1AvbZ__Gkw3LeyB",
+     "name": "Jazmin Ghent",
+     "date": "2027-02-05",
+     "venue": "Ludlow Garage Cincinnati",
+     "city": "Cincinnati",
+     "state": "OH",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/jazmin-ghent-cincinnati-ohio-02-05-2027/event/1600659C927C2E7A",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-02T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Travis Cloer",
+   "artist_id": "K8vZ9178i4f",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "1AvjZ_bGkT6wWmF",
+     "name": "Travis Cloer - A Frankie Valli Songbook",
+     "artist": "Travis Cloer",
+     "artist_id": "K8vZ9178i4f",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-12",
+     "time": "19:00:00",
+     "venue": "Access at Aliante Casino & Hotel",
+     "city": "North Las Vegas",
+     "state": "NV",
+     "url": "https://www.ticketmaster.com/travis-cloer-a-frankie-valli-songbook-north-las-vegas-nevada-02-12-2027/event/1700658FC7CBDB88",
+     "public_start": "2027-01-04T18:00:00Z",
+     "presales": [
+      {
+       "label": "Boyd Rewards Presale",
+       "start": "2027-01-02T18:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-03T18:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Social Media Presale",
+       "start": "2027-01-03T18:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Ticketmaster Presale",
+       "start": "2027-01-03T18:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/1700658FC7CBDB88/staticImage?type=png&systemId=HOST",
+     "genre": "Rock / Pop",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Boyd Rewards Presale",
+     "labels": [
+      "Boyd Rewards Presale"
+     ],
+     "start": "2027-01-02T18:00:00Z",
+     "shows": [
+      "1AvjZ_bGkT6wWmF"
+     ]
+    },
+    {
+     "label": "Artist Presale / Social Media Presale / Ticketmaster Presale",
+     "labels": [
+      "Artist Presale",
+      "Social Media Presale",
+      "Ticketmaster Presale"
+     ],
+     "start": "2027-01-03T18:00:00Z",
+     "shows": [
+      "1AvjZ_bGkT6wWmF"
+     ]
+    },
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-04T18:00:00Z",
+     "shows": [
+      "1AvjZ_bGkT6wWmF"
+     ]
+    }
+   ],
+   "next_start": "2027-01-02T18:00:00Z",
+   "score": 0,
+   "reasons": [
+    "20 Deezer fans"
+   ],
+   "deezer_fans": 20,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "1AvjZ_bGkT6wWmF",
+     "name": "Travis Cloer - A Frankie Valli Songbook",
+     "date": "2027-02-12",
+     "venue": "Access at Aliante Casino & Hotel",
+     "city": "North Las Vegas",
+     "state": "NV",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/travis-cloer-a-frankie-valli-songbook-north-las-vegas-nevada-02-12-2027/event/1700658FC7CBDB88",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T18:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "The Woods",
+   "artist_id": "K8vZ9175VbV",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "rZ7HnEZ1A47EZN",
+     "name": "Sunday Spotlight with The Woods; Presented by Southbound Tequila",
+     "artist": "The Woods",
+     "artist_id": "K8vZ9175VbV",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-01-10",
+     "time": "18:00:00",
+     "venue": "The Bluebird Cafe",
+     "city": "Nashville",
+     "state": "TN",
+     "url": "https://www.ticketweb.com/event/sunday-spotlight-with-the-woods-the-bluebird-cafe-tickets/15127023",
+     "public_start": "2027-01-04T14:00:00Z",
+     "presales": [],
+     "seatmap": "",
+     "genre": "Other",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "***Please note, when you make a reservation at The Bluebird Cafe, you are agreeing to the following terms & conditions: - Ticket reservations at The Bluebird Cafe are an agreement to pay the cover charge and applicable taxes/fees and to meet the $15.00 per seat food and/or drink minimum. - If you are a no show, we reserve the right to charge your credit card for the $15.00 minimum for each seat in your reservation. - Ticket reservations are for your personal use. They are NOT transferrable and NOT for resale! We perform random I.D. checks and the name on the reservation must match the name on ",
+     "info": "The Bluebird Cafe's Sunday Spotlight is a weekly showcase for up-and-coming bands, offering a one-hour performance focused on individual acts rather than the traditional in-the-round format. There are 18 tables, 8 bar seats and 8 church pew seats available for reservation. The remaining pew seats for this show are not reserved in advance. These seats are available on a first come/first served basis when doors open. Ticket reservations at The Bluebird Cafe are an agreement to pay the cover charge and applicable taxes/fees and to meet the $15.00 per seat food and/or drink minimum. There is a 6 s",
+     "safetix": false,
+     "all_in": false,
+     "face_min": 21.49,
+     "face_max": 21.49
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-04T14:00:00Z",
+     "shows": [
+      "rZ7HnEZ1A47EZN"
+     ]
+    }
+   ],
+   "next_start": "2027-01-04T14:00:00Z",
+   "score": 0,
+   "reasons": [
+    "253 Deezer fans"
+   ],
+   "deezer_fans": 253,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "rZ7HnEZ1A47EZN",
+     "name": "Sunday Spotlight with The Woods; Presented by Southbound Tequila",
+     "date": "2027-01-10",
+     "venue": "The Bluebird Cafe",
+     "city": "Nashville",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketweb.com/event/sunday-spotlight-with-the-woods-the-bluebird-cafe-tickets/15127023",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T14:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "USF Jazztet",
+   "artist_id": "K8vZ9175qS7",
+   "artist_upcoming": 2,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1VZ_bXNQfEm",
+     "name": "USF Jazztet",
+     "artist": "USF Jazztet",
+     "artist_id": "K8vZ9175qS7",
+     "artist_upcoming": 2,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-04",
+     "time": "19:30:00",
+     "venue": "USF Barness Recital Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/usf-jazztet-tampa-florida-02-04-2027/event/0D00658FA36949EE",
+     "public_start": "2027-01-04T16:00:00Z",
+     "presales": [],
+     "seatmap": "",
+     "genre": "Jazz",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "Reserve a free ticket in advance, with the option to add a donation. Contributions at any level help ensure Arts Unbound events remain free and accessible for all. Tickets are required and are limited to two per Ticketmaster account. Seating is guaranteed until 5 minutes before the show start time. Afterwards, tickets will be released to patrons waiting in line. The lobby will open 1 hour prior to the event, and the hall will open approximately 30 minutes before the performance. By reserving a free ticket, you may receive updates and news about future events and experiences happening at the US",
+     "info": "Join the USF Jazztet, under the direction of LaRue Nickelson, for a concert of classic and contemporary jazz works for small groups. The USF Jazztet is our top combo and features our very best student musicians in a small ensemble setting.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    },
+    {
+     "id": "vvG1VZ__k-mAIN",
+     "name": "USF Jazztet",
+     "artist": "USF Jazztet",
+     "artist_id": "K8vZ9175qS7",
+     "artist_upcoming": 2,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-03-23",
+     "time": "19:30:00",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/usf-jazztet-tampa-florida-03-23-2027/event/0D006591A1B85A23",
+     "public_start": "2027-01-04T16:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0D006591A1B85A23/staticImage?type=png&systemId=HOST",
+     "genre": "Jazz",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "Reserve a free ticket in advance, with the option to add a donation. Contributions at any level help ensure Arts Unbound events remain free and accessible for all. Tickets are required and are limited to two per Ticketmaster account. Seating is guaranteed until 5 minutes before the show start time. Afterwards, tickets will be released to patrons waiting in line. The lobby will open 1 hour prior to the event, and the hall will open approximately 30 minutes before the performance. By reserving a free ticket, you may receive updates and news about future events and experiences happening at the US",
+     "info": "Join the USF Jazztet, under the direction of LaRue Nickelson, for a concert of classic and contemporary jazz works for small groups. The evening will feature Mike MacArthur. The USF Jazztet is our top combo and features our very best student musicians in a small ensemble setting.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-04T16:00:00Z",
+     "shows": [
+      "vvG1VZ__k-mAIN",
+      "vvG1VZ_bXNQfEm"
+     ]
+    }
+   ],
+   "next_start": "2027-01-04T16:00:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vvG1VZ_bXNQfEm",
+     "name": "USF Jazztet",
+     "date": "2027-02-04",
+     "venue": "USF Barness Recital Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/usf-jazztet-tampa-florida-02-04-2027/event/0D00658FA36949EE",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ__k-mAIN",
+     "name": "USF Jazztet",
+     "date": "2027-03-23",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/usf-jazztet-tampa-florida-03-23-2027/event/0D006591A1B85A23",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Jazz Orchestra",
+   "artist_id": "K8vZ9179mf7",
+   "artist_upcoming": 2,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1VZ__kR_MKS",
+     "name": "USF Jazz Orchestra with Matt McCutchen and Asher Carlson",
+     "artist": "Jazz Orchestra",
+     "artist_id": "K8vZ9179mf7",
+     "artist_upcoming": 2,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-04-07",
+     "time": "19:30:00",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-matt-mccutchen-tampa-florida-04-07-2027/event/0D006591AF6774F3",
+     "public_start": "2027-01-04T16:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0D006591AF6774F3/staticImage?type=png&systemId=HOST",
+     "genre": "Jazz",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "Reserve a free ticket in advance, with the option to add a donation. Contributions at any level help ensure Arts Unbound events remain free and accessible for all. Tickets are required and are limited to two per Ticketmaster account. Seating is guaranteed until 5 minutes before the show start time. Afterwards, tickets will be released to patrons waiting in line. The lobby will open 1 hour prior to the event, and the hall will open approximately 30 minutes before the performance. By reserving a free ticket, you may receive updates and news about future events and experiences happening at the US",
+     "info": "The USF Jazz Orchestra, under the direction of Tom Brantley, will perform Wednesday, April 7th at 7:30 p.m. in the Zinober Concert Hall on campus. This evening will feature the music of Berstein and Ellington, with guest artists Matthew McCutchen and Asher Carlson.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-04T16:00:00Z",
+     "shows": [
+      "vvG1VZ__kR_MKS"
+     ]
+    }
+   ],
+   "next_start": "2027-01-04T16:00:00Z",
+   "score": 0,
+   "reasons": [
+    "39 Deezer fans"
+   ],
+   "deezer_fans": 39,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vvG1VZ__kR_MKS",
+     "name": "USF Jazz Orchestra with Matt McCutchen and Asher Carlson",
+     "date": "2027-04-07",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-matt-mccutchen-tampa-florida-04-07-2027/event/0D006591AF6774F3",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "John Fedchock",
+   "artist_id": "K8vZ917uyof",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1VZ_bXiVg_C",
+     "name": "USF Jazz Orchestra With John Fedchock And Jennifer Wharton",
+     "artist": "John Fedchock",
+     "artist_id": "K8vZ917uyof",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-10",
+     "time": "19:30:00",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-john-fedchock-tampa-florida-02-10-2027/event/0D00658FACD3564E",
+     "public_start": "2027-01-04T16:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0D00658FACD3564E/staticImage?type=png&systemId=HOST",
+     "genre": "Jazz",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "Reserve a free ticket in advance, with the option to add a donation. Contributions at any level help ensure Arts Unbound events remain free and accessible for all. Tickets are required and are limited to two per Ticketmaster account. Seating is guaranteed until 5 minutes before the show start time. Afterwards, tickets will be released to patrons waiting in line. The lobby will open 1 hour prior to the event, and the hall will open approximately 30 minutes before the performance. By reserving a free ticket, you may receive updates and news about future events and experiences happening at the US",
+     "info": "In their second concert of the spring, the USF Jazz Orchestra, under the direction of Tom Brantley, will perform Wednesday, February 10th at 7:30 p.m. in the Zinober Concert Hall on campus. The evening will feature John Fedchock and Jennifer Wharton. The USF Jazz Orchestra is the top jazz big band at USF. It is a 20-piece traditional big-band jazz ensemble performing both classic and contemporary arrangements and compositions",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-04T16:00:00Z",
+     "shows": [
+      "vvG1VZ_bXiVg_C"
+     ]
+    }
+   ],
+   "next_start": "2027-01-04T16:00:00Z",
+   "score": 0,
+   "reasons": [
+    "80 Deezer fans"
+   ],
+   "deezer_fans": 80,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vvG1VZ_bXiVg_C",
+     "name": "USF Jazz Orchestra With John Fedchock And Jennifer Wharton",
+     "date": "2027-02-10",
+     "venue": "Peter and Cynthia Zinober Concert Hall",
+     "city": "Tampa",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/usf-jazz-orchestra-with-john-fedchock-tampa-florida-02-10-2027/event/0D00658FACD3564E",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-04T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Kip Moore",
+   "artist_id": "K8vZ9172COf",
+   "artist_upcoming": 5,
+   "spotify_url": "https://open.spotify.com/artist/2hJPr4lk7Q8SSvCVBl9fWM",
+   "mbid": "3afa378a-4a7f-46f5-b686-f41ee2287c0c",
+   "shows": [
+    {
+     "id": "vvG1VZ_bIeCUlP",
+     "name": "Warrior Family Foundation Benefit Concert ft Kip Moore",
+     "artist": "Kip Moore",
+     "artist_id": "K8vZ9172COf",
+     "artist_upcoming": 5,
+     "spotify_url": "https://open.spotify.com/artist/2hJPr4lk7Q8SSvCVBl9fWM",
+     "mbid": "3afa378a-4a7f-46f5-b686-f41ee2287c0c",
+     "date": "2027-03-03",
+     "time": "19:00:00",
+     "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+     "city": "Miami Beach",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/warrior-family-foundation-benefit-concert-ft-miami-beach-florida-03-03-2027/event/0D00658A023B6AE5",
+     "public_start": "2027-01-05T15:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0D00658A023B6AE5/staticImage?type=png&systemId=HOST",
+     "genre": "Country",
+     "ticket_limit": "There is an overall 6 ticket limit for this event.",
+     "limit_n": 6,
+     "please_note": "Doors will open at 6:00pm with program starting at 7:00pm. Artist will take the stage at approx. 8:00pm Your support will directly fuel life-changing programs, including career and wellness transtion support. It will be an unforgettable evening of music, purpose, and community honoring the extraordinary individuals and families who have sacrificed so much in service to our nation.",
+     "info": "The Warrior Family Foundation Concert will feature acclaimed multi-PLATINUM singer/songwriter Kip Moore, known for his raw, authentic sound, powerful storytelling, and electrifying live performances. Moore will take the stage for a private concert before an exclusive audience of leaders from defense, aerospace, technology, finance, healthcare, government, and Fortune 500 organizations.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-05T15:00:00Z",
+     "shows": [
+      "vvG1VZ_bIeCUlP"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T15:00:00Z",
+   "score": 20,
+   "reasons": [
+    "1.4M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 1400000,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vvG1VZ_bIeCUlP",
+     "name": "Warrior Family Foundation Benefit Concert ft Kip Moore",
+     "date": "2027-03-03",
+     "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+     "city": "Miami Beach",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/warrior-family-foundation-benefit-concert-ft-miami-beach-florida-03-03-2027/event/0D00658A023B6AE5",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-05T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1k78vP_tGA20PWJ",
+     "name": "Dauphin's Countryfest",
+     "date": "2027-07-02",
+     "venue": "Selo Ukraina",
+     "city": "Dauphin",
+     "state": "MB",
+     "country": "CA",
+     "url": "https://on.fgtix.com/trk/XWW4b",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-06T17:20:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1k78vP_tGA2YATC",
+     "name": "Dauphin's Countryfest",
+     "date": "2027-07-03",
+     "venue": "Selo Ukraina",
+     "city": "Dauphin",
+     "state": "MB",
+     "country": "CA",
+     "url": "https://on.fgtix.com/trk/XWW4b",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-06T17:21:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1k78vP_tGA2HJZ8",
+     "name": "Dauphin's Countryfest",
+     "date": "2027-07-04",
+     "venue": "Selo Ukraina",
+     "city": "Dauphin",
+     "state": "MB",
+     "country": "CA",
+     "url": "https://on.fgtix.com/trk/XWW4b",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-06T17:22:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Adnan Sami",
+   "artist_id": "K8vZ9172be0",
+   "artist_upcoming": 2,
+   "spotify_url": "https://open.spotify.com/artist/0kJO65h553i1iGsZutBuqz",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1YZ__buiyjo",
+     "name": "LIFT OFF!!",
+     "artist": "Adnan Sami",
+     "artist_id": "K8vZ9172be0",
+     "artist_upcoming": 2,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-04-11",
+     "time": "19:30:00",
+     "venue": "Music Hall At Fair Park",
+     "city": "Dallas",
+     "state": "TX",
+     "url": "https://www.ticketmaster.com/lift-off-dallas-texas-04-11-2027/event/0C0065960DB39711",
+     "public_start": "2027-01-05T16:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0C0065960DB39711/staticImage?type=png&systemId=HOST",
+     "genre": "World",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "For up-to-date Health & Safety information, visit www.broadwaydallas.org The Music Hall features several wheelchair-accessible and limited mobility locations on the orchestra level. Currently, accessible seating is not available in the balcony, and the balcony can only be accessed via stairs. When arriving at Fair Park for your Broadway Dallas performance, please enter through Gate 5 to access event parking. We recommend allowing extra time for your arrival to ensure a smooth and timely experience. All ticket holders are subject to bag checks and weapon screening. Items that Music Hall managem",
+     "info": "Adnan Sami a Bollywood Singer/Musician awarded fasted Piano player in the world and bringing Bollywood's nostalgia to this tour LIFT OFF!! after 11 years to Dallas, TX.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-05T16:00:00Z",
+     "shows": [
+      "vvG1YZ__buiyjo"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T16:00:00Z",
+   "score": 30,
+   "reasons": [
+    "7.5M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 7500000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "vvG1YZ__buiyjo",
+     "name": "LIFT OFF!!",
+     "date": "2027-04-11",
+     "venue": "Music Hall At Fair Park",
+     "city": "Dallas",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/lift-off-dallas-texas-04-11-2027/event/0C0065960DB39711",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-05T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AeZkpbGkdvLFX0",
+     "name": "Adnan Sami",
+     "date": "2027-04-17",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/adnan-sami-atlantic-city-new-jersey-04-17-2027/event/02006598C17C8FA4",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-24T20:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "ASU Kerr Tuesday Morning Music & Tea",
+   "artist_id": "K8vZ9179fF7",
+   "artist_upcoming": 4,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "1Av0Z_4GkSq8MaR",
+     "name": "ASU Kerr Tuesday Morning Music & Tea",
+     "artist": "ASU Kerr Tuesday Morning Music & Tea",
+     "artist_id": "K8vZ9179fF7",
+     "artist_upcoming": 4,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-01-19",
+     "time": "10:30:00",
+     "venue": "ASU Kerr",
+     "city": "Scottsdale",
+     "state": "AZ",
+     "url": "https://www.ticketmaster.com/asu-kerr-tuesday-morning-music-tea-scottsdale-arizona-01-19-2027/event/1900655CDD43726F",
+     "public_start": "2027-01-05T17:30:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/1900655CDD43726F/staticImage?type=png&systemId=HOST",
+     "genre": "Classical / Classical/Vocal",
+     "ticket_limit": "Please note: There is a ticket limit of 6 tickets per person and per credit card on this event.",
+     "limit_n": 6,
+     "please_note": "Tuesday Morning Music & Tea co-presented with ASU School of Music Tea service starts at 9:30 am, Concert at 10:30 am",
+     "info": "Join Assistant Professor Jeff Anderle of ASU's School of Music, Dance and Theatre and his students for a morning of exceptional chamber music at the historic ASU Kerr. Featuring clarinet and string quartet, the performance highlights the talent, musicianship and artistry of the next generation of performers in one of the Valley's most beloved concert venues.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-05T17:30:00Z",
+     "shows": [
+      "1Av0Z_4GkSq8MaR"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T17:30:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "1Av0Z_4GkSq8MaR",
+     "name": "ASU Kerr Tuesday Morning Music & Tea",
+     "date": "2027-01-19",
+     "venue": "ASU Kerr",
+     "city": "Scottsdale",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/asu-kerr-tuesday-morning-music-tea-scottsdale-arizona-01-19-2027/event/1900655CDD43726F",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-05T17:30:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1Av0Z_4GkSqT95h",
+     "name": "ASU Kerr Tuesday Morning Music & Tea",
+     "date": "2027-02-16",
+     "venue": "ASU Kerr",
+     "city": "Scottsdale",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/asu-kerr-tuesday-morning-music-tea-scottsdale-arizona-02-16-2027/event/1900655CDDFD72DB",
+     "seller": "Ticketmaster",
+     "sale": "2027-02-02T17:30:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1Av0Z_4GkS-a6oN",
+     "name": "ASU Kerr Tuesday Morning Music & Tea",
+     "date": "2027-03-23",
+     "venue": "ASU Kerr",
+     "city": "Scottsdale",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/asu-kerr-tuesday-morning-music-tea-scottsdale-arizona-03-23-2027/event/1900655CE1247463",
+     "seller": "Ticketmaster",
+     "sale": "2027-03-09T17:30:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1Av0Z_4GkS-V6KI",
+     "name": "ASU Kerr Tuesday Morning Music & Tea",
+     "date": "2027-04-13",
+     "venue": "ASU Kerr",
+     "city": "Scottsdale",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/asu-kerr-tuesday-morning-music-tea-scottsdale-arizona-04-13-2027/event/1900655CE1D074E8",
+     "seller": "Ticketmaster",
+     "sale": "2027-03-30T17:30:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Bootsy Collins",
+   "artist_id": "K8vZ9175zG0",
+   "artist_upcoming": 1,
+   "spotify_url": "https://open.spotify.com/artist/5K0rbdBrs2tNXe5LeWMATT?autoplay=true",
+   "mbid": "b0ca0d85-24a8-4a00-860d-357ff688b69c",
+   "shows": [
+    {
+     "id": "vv170Z__GkBWaJYr",
+     "name": "Kentyah & Norwood Present: A Tribute to Bootsy Collins & Bill Laswell ",
+     "artist": "Bootsy Collins",
+     "artist_id": "K8vZ9175zG0",
+     "artist_upcoming": 1,
+     "spotify_url": "https://open.spotify.com/artist/5K0rbdBrs2tNXe5LeWMATT?autoplay=true",
+     "mbid": "b0ca0d85-24a8-4a00-860d-357ff688b69c",
+     "date": "2027-01-27",
+     "time": "20:00:00",
+     "venue": "The Regent Theater",
+     "city": "Los Angeles",
+     "state": "CA",
+     "url": "https://www.ticketmaster.com/kentyah-norwood-present-a-tribute-to-los-angeles-california-01-27-2027/event/0900659EBD266C1E",
+     "public_start": "2027-01-05T18:00:00Z",
+     "presales": [
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-01T18:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "LIVE NATION PRESALE",
+       "start": "2027-01-01T18:00:00Z",
+       "url": "https://www.livenation.com/allaccess",
+       "description": "Live Nation Presales are available exclusively to Live Nation All Access members. It only takes a minute to join and membership is free. Sign into Ticketmaster with the same email address you use for All Access to automatically unlock the presale (no presale codes)."
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0900659EBD266C1E/staticImage?type=png&systemId=HOST",
+     "genre": "R&B",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "The Regent Theater is located in DTLA at 448 S Main Street. The Regent is a cashless venue. For any ADA accommodations please email us at Access@regentdtla.com",
+     "info": "Doors:7pm Show: 8pm 18+ Only",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-05T18:00:00Z",
+     "shows": [
+      "vv170Z__GkBWaJYr"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T18:00:00Z",
+   "score": 30,
+   "reasons": [
+    "3.3M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 3300000,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vv170Z__GkBWaJYr",
+     "name": "Kentyah & Norwood Present: A Tribute to Bootsy Collins & Bill Laswell ",
+     "date": "2027-01-27",
+     "venue": "The Regent Theater",
+     "city": "Los Angeles",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/kentyah-norwood-present-a-tribute-to-los-angeles-california-01-27-2027/event/0900659EBD266C1E",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-05T18:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "The Rock Orchestra",
+   "artist_id": "K8vZ917hdF7",
+   "artist_upcoming": 60,
+   "spotify_url": "",
+   "mbid": "89c97b91-287c-4767-b949-c1f901fc4bf5",
+   "shows": [
+    {
+     "id": "vv17bZ__GkX4lglH",
+     "name": "The Rock Orchestra By Candlelight",
+     "artist": "The Rock Orchestra",
+     "artist_id": "K8vZ917hdF7",
+     "artist_upcoming": 60,
+     "spotify_url": "",
+     "mbid": "89c97b91-287c-4767-b949-c1f901fc4bf5",
+     "date": "2027-09-14",
+     "time": "19:30:00",
+     "venue": "Orpheum Theatre Sioux City",
+     "city": "Sioux City",
+     "state": "IA",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-sioux-city-iowa-09-14-2027/event/0600659F95AF5AFC",
+     "public_start": "2027-01-07T19:00:00Z",
+     "presales": [
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-05T19:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Venue Presale",
+       "start": "2027-01-06T19:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0600659F95AF5AFC/staticImage?type=png&systemId=HOST",
+     "genre": "Rock / Pop",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Artist Presale",
+     "labels": [
+      "Artist Presale"
+     ],
+     "start": "2027-01-05T19:00:00Z",
+     "shows": [
+      "vv17bZ__GkX4lglH"
+     ]
+    },
+    {
+     "label": "Venue Presale",
+     "labels": [
+      "Venue Presale"
+     ],
+     "start": "2027-01-06T19:00:00Z",
+     "shows": [
+      "vv17bZ__GkX4lglH"
+     ]
+    },
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-07T19:00:00Z",
+     "shows": [
+      "vv17bZ__GkX4lglH"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T19:00:00Z",
+   "score": 0,
+   "reasons": [
+    "2.4K Deezer fans"
+   ],
+   "deezer_fans": 2379,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "17FYv0G6uEtrjNl",
+     "name": "The Rock Orchestra",
+     "date": "2027-02-14",
+     "venue": "Vaillant Live, Derby",
+     "city": "Derby",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/the-rock-orchestra-derby-14-02-2027/event/230064D9E979C8EB",
+     "seller": "Ticketmaster",
+     "sale": "2026-07-14T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ_8MWxRb9",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-02",
+     "venue": "Sunrise Theatre",
+     "city": "Fort Pierce",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-fort-pierce-florida-03-02-2027/event/0D00650DFD8AF617",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-25T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAvvPb",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-03",
+     "venue": "RP Funding Center Youkey Theatre",
+     "city": "Lakeland",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvvPb",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AxZkf_GkeD5SzQ",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-03-04",
+     "venue": "Donald L. Tucker Civic Center",
+     "city": "Tallahassee",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-tallahassee-florida-03-04-2027/event/22006519BB2F3E1A",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-15T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1zZ_8S9Odjs",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-03-06",
+     "venue": "Savannah Civic Center - Johnny Mercer Theatre",
+     "city": "Savannah",
+     "state": "GA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-savannah-georgia-03-06-2027/event/0E00650CD7803731",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-21T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5eVZ_3CcOT09",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-07",
+     "venue": "Township Auditorium",
+     "city": "Columbia",
+     "state": "SC",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-columbia-south-carolina-03-07-2027/event/2D006523AD83F917",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-18T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5eVZ_COMu2ec",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-08",
+     "venue": "Spartanburg Memorial Auditorium",
+     "city": "Spartanburg",
+     "state": "SC",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-spartanburg-south-carolina-03-08-2027/event/2D0064E83734F0AD",
+     "seller": "Ticketmaster",
+     "sale": "2026-07-24T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5eVZ_2r1ybt1",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-03-10",
+     "venue": "Steven Tanger Center for the Performing Arts",
+     "city": "Greensboro",
+     "state": "NC",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-greensboro-north-carolina-03-10-2027/event/2D0064F78AE58A4A",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-07T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv168vPaaeZZ7Cava",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-03-11",
+     "venue": "Berglund Performing Arts Theatre",
+     "city": "Roanoke",
+     "state": "VA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-roanoke-virginia-03-11-2027/event/010065249080D808",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-18T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5eVZ_32fGD6X",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-12",
+     "venue": "Martin Marietta Center for the Performing Arts",
+     "city": "Raleigh",
+     "state": "NC",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-raleigh-north-carolina-03-12-2027/event/2D006523D433B1FE",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-18T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AA7AbA",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-13",
+     "venue": "Altria Theater",
+     "city": "Richmond",
+     "state": "VA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7AbA",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AvZk4xGkegqBk0",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-15",
+     "venue": "The Dome by Rutter Mills",
+     "city": "Virginia Beach",
+     "state": "VA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-virginia-beach-virginia-03-15-2027/event/01006562B577A1A4",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-13T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1FZ_2wovaku",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-03-16",
+     "venue": "Hershey Theatre",
+     "city": "Hershey",
+     "state": "PA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-hershey-pennsylvania-03-16-2027/event/020064FC9104918D",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-06T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAZPb3",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-17",
+     "venue": "Garde Arts Center",
+     "city": "New London",
+     "state": "CT",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZPb3",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vVZ_8l8rQWQ",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-18",
+     "venue": "Palace Theatre Stamford",
+     "city": "Stamford",
+     "state": "CT",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-stamford-connecticut-03-18-2027/event/1D00650AD079AF5A",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-24T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG17Z_2Mojm-X",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-20",
+     "venue": "SNHU Arena",
+     "city": "Manchester",
+     "state": "NH",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-manchester-new-hampshire-03-20-2027/event/010064FDD172E87E",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-11T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAvP_J",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-21",
+     "venue": "Merrill Auditorium",
+     "city": "Portland",
+     "state": "ME",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvP_J",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAZtaO",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-22",
+     "venue": "Providence Performing Arts",
+     "city": "Providence",
+     "state": "RI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZtaO",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7vGF_o2pF9-1",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-23",
+     "venue": "Landmark Theatre",
+     "city": "Syracuse",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-syracuse-new-york-03-23-2027/event/00006513D621784A",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-27T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17fZ_3GklLFw2V",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-26",
+     "venue": "Akron Civic Theatre",
+     "city": "Akron",
+     "state": "OH",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-akron-ohio-03-26-2027/event/0500652ADF2323F4",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-18T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAvvok",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-27",
+     "venue": "Miller Auditorium",
+     "city": "Kalamazoo",
+     "state": "MI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvvok",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1A7ZkfdGke0S9Jk",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-29",
+     "venue": "Coronado Theatre",
+     "city": "Rockford",
+     "state": "IL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-rockford-illinois-03-29-2027/event/04006503A4CD7986",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-14T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAZsJf",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-30",
+     "venue": "Southern Kentucky Performing Arts Center",
+     "city": "Bowling Green",
+     "state": "KY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZsJf",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_8wCQAJB",
+     "name": "The Rock Orchestra",
+     "date": "2027-03-31",
+     "venue": "The Orpheum Theatre Memphis",
+     "city": "Memphis",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-memphis-tennessee-03-31-2027/event/1B00650C8E6859BA",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-20T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_8B02XUj",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-01",
+     "venue": "Thalia Mara Hall",
+     "city": "Jackson",
+     "state": "MS",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-jackson-mississippi-04-01-2027/event/1B00650EA43FED9C",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-27T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "15eZZ_8QaQvq3",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-04",
+     "venue": "VBC Mark C Smith Concert Hall",
+     "city": "Huntsville",
+     "state": "AL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-huntsville-alabama-04-04-2027/event/2000650689681752",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-21T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_8yLa3rd",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-05",
+     "venue": "Robinson Center",
+     "city": "Little Rock",
+     "state": "AR",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-little-rock-arkansas-04-05-2027/event/1B00650E5F252783",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-21T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_8m_Lpzj",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-06",
+     "venue": "Baton Rouge River Center Theater",
+     "city": "Baton Rouge",
+     "state": "LA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-baton-rouge-louisiana-04-06-2027/event/1B00650B997D6E1C",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-21T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5dIZ_8hZwuOk",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-07",
+     "venue": "Julie Rogers Theatre",
+     "city": "Beaumont",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-beaumont-texas-04-07-2027/event/3A006506C0C8D806",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-25T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1YZ_p9JLP2j",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-08",
+     "venue": "Music Hall At Fair Park",
+     "city": "Dallas",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-dallas-texas-04-08-2027/event/0C006565E67E53DC",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-18T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1YZ_oxw99n_",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-10",
+     "venue": "Kay Yeager Coliseum",
+     "city": "Wichita Falls",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-wichita-falls-texas-04-10-2027/event/0C006518B25D7A99",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-03T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAvZvs",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-11",
+     "venue": "Civic Center Music Hall",
+     "city": "Oklahoma City",
+     "state": "OK",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvZvs",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "11G8vPC_ZECev2",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-25",
+     "venue": "Avenir Centre",
+     "city": "Moncton",
+     "state": "NB",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-moncton-new-brunswick-04-25-2027/event/310065399027382E",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-06T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AsZkfsGkdArkHY",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-26",
+     "venue": "Scotiabank Centre",
+     "city": "Halifax",
+     "state": "NS",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-halifax-nova-scotia-04-26-2027/event/31006531C5786F30",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-06T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1kG8vPjMGACDetI",
+     "name": "The Rock Orchestra par Candlelight",
+     "date": "2027-04-29",
+     "venue": "Centre Videotron",
+     "city": "Quebec",
+     "state": "QC",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-par-candlelight-quebec-quebec-04-29-2027/event/310065737EEC2A68",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-27T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1Ad7Z_fGkUpK78X",
+     "name": "The Rock Orchestra",
+     "date": "2027-04-30",
+     "venue": "Canadian Tire Centre",
+     "city": "Kanata",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-kanata-ontario-04-30-2027/event/3100654D964C443E",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-22T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "168Zk46jOZAud186",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-02",
+     "venue": "Slush Puppie Place",
+     "city": "Kingston",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-kingston-ontario-05-02-2027/event/10006547720C29F6",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-16T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "16vZZ_p0ZG7Ic84",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-05",
+     "venue": "Canada Life Place",
+     "city": "London",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-london-ontario-05-05-2027/event/1000656900A2D415",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-20T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvZZ_fGkBVNCeP",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-06",
+     "venue": "Tribute Communities Centre",
+     "city": "Oshawa",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-oshawa-ontario-05-06-2027/event/1000654EB48CE0A5",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-29T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvZZ_9GknrLP-U",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-05-07",
+     "venue": "Mississauga Sports & Entertainment Centre",
+     "city": "Mississauga",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-by-candlelight-mississauga-ontario-05-07-2027/event/1000657A9E7E5876",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-17T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1A8ZkfsGkdITzhf",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-13",
+     "venue": "The Auditorium",
+     "city": "Thunder Bay",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-thunder-bay-ontario-05-13-2027/event/10006531E8FF86D4",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-29T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAekjy",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-15",
+     "venue": "Centennial Concert Hall",
+     "city": "Winnipeg",
+     "state": "MB",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAekjy",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AoZk4oGkd380XF",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-16",
+     "venue": "Assiniboine Credit Union Place",
+     "city": "Brandon",
+     "state": "MB",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-brandon-manitoba-05-16-2027/event/11006551D2424F88",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-23T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AA7KqF",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-17",
+     "venue": "Conexus Performing Arts Center",
+     "city": "Regina",
+     "state": "SK",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7KqF",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AoZk4NGke-wP1h",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-19",
+     "venue": "Northern Alberta Jubilee Auditorium",
+     "city": "Edmonton",
+     "state": "AB",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-edmonton-alberta-05-19-2027/event/11006563A1CA529B",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-13T19:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AoZk4sGkd_F_vu",
+     "name": "The Rock Orchestra",
+     "date": "2027-05-22",
+     "venue": "WinSport Event Centre",
+     "city": "Calgary",
+     "state": "AB",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-calgary-alberta-05-22-2027/event/11006571D921904D",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-27T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AoZk4MGkettJm-",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-05-29",
+     "venue": "Rogers Forum",
+     "city": "Abbotsford",
+     "state": "BC",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/the-rock-orchestra-by-candlelight-abbotsford-british-columbia-05-29-2027/event/11006577A9A66BA1",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AKZkp6Gkd6uFOd",
+     "name": "The Rock Orchestra by Candlelight",
+     "date": "2027-07-16",
+     "venue": "Townsville Entertainment and Convention Centre",
+     "city": "Townsville City",
+     "state": "QLD",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-by-candlelight-townsville-city-16-07-2027/event/13006587C7348803",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T00:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvGZ_4Gkn3Ue-x",
+     "name": "The Rock Orchestra",
+     "date": "2027-07-19",
+     "venue": "Thebarton Theatre",
+     "city": "Torrensville",
+     "state": "SA",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-torrensville-19-07-2027/event/1300655A92D82862",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-05T02:30:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AKZk40GkdlDXJp",
+     "name": "The Rock Orchestra",
+     "date": "2027-07-21",
+     "venue": "State Theatre, Sydney",
+     "city": "Sydney",
+     "state": "NSW",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-sydney-21-07-2027/event/13006564EBEFE996",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-11T23:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "16vGZ_4Q4G7I07X",
+     "name": "The Rock Orchestra",
+     "date": "2027-07-22",
+     "venue": "Anita's Theatre",
+     "city": "Thirroul",
+     "state": "NSW",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-thirroul-22-07-2027/event/1300655695A2413E",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-29T02:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AKZk4pGke04ASB",
+     "name": "The Rock Orchestra",
+     "date": "2027-07-22",
+     "venue": "Anita's Theatre",
+     "city": "Thirroul",
+     "state": "NSW",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-thirroul-22-07-2027/event/13006556A4545CFA",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-29T02:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AKZk40Gkd-_uXf",
+     "name": "The Rock Orchestra",
+     "date": "2027-07-31",
+     "venue": "Palais Theatre",
+     "city": "St Kilda",
+     "state": "VIC",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-st-kilda-31-07-2027/event/13006564E164DF94",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-11T23:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AKZk4SGkd2g1EA",
+     "name": "The Rock Orchestra by Candlelight",
+     "date": "2027-08-03",
+     "venue": "Perth HPC",
+     "city": "Mt Claremont",
+     "state": "WA",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/the-rock-orchestra-by-candlelight-mt-claremont-03-08-2027/event/13006573CFD4A9C5",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-26T05:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAk4As",
+     "name": "The Rock Orchestra",
+     "date": "2027-09-08",
+     "venue": "Miller High Life Theatre",
+     "city": "Milwaukee",
+     "state": "WI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4As",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17bZ_bGkmPcsej",
+     "name": "The Rock Orchestra",
+     "date": "2027-09-10",
+     "venue": "Mayo Civic Center Auditorium",
+     "city": "Rochester",
+     "state": "MN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-rochester-minnesota-09-10-2027/event/0600658BA5B7109C",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-23T19:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1kbZ_bJ9G7gG5J",
+     "name": "The Rock Orchestra",
+     "date": "2027-09-11",
+     "venue": "DECC Symphony Hall",
+     "city": "Duluth",
+     "state": "MN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-duluth-minnesota-09-11-2027/event/0600658997D4C2E6",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-23T19:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17bZ__GkX4lglH",
+     "name": "The Rock Orchestra By Candlelight",
+     "date": "2027-09-14",
+     "venue": "Orpheum Theatre Sioux City",
+     "city": "Sioux City",
+     "state": "IA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-rock-orchestra-by-candlelight-sioux-city-iowa-09-14-2027/event/0600659F95AF5AFC",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-07T19:00:00Z",
+     "status": "upcoming",
+     "just_added": true,
+     "added_at": "2026-12-31T23:37:32.537508+00:00"
+    }
+   ]
+  },
+  {
+   "artist": "Hailai Amu \u6d77\u6765\u963f\u6728",
+   "artist_id": "K8vZ917rETf",
+   "artist_upcoming": 3,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1HZ__dQFJla",
+     "name": "Hailai Ahmu : Let's meet Concert",
+     "artist": "Hailai Amu \u6d77\u6765\u963f\u6728",
+     "artist_id": "K8vZ917rETf",
+     "artist_upcoming": 3,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-24",
+     "time": "19:00:00",
+     "venue": "McCaw Hall",
+     "city": "Seattle",
+     "state": "WA",
+     "url": "https://www.ticketmaster.com/hailai-ahmu-lets-meet-concert-seattle-washington-02-24-2027/event/0F006590DA226AC9",
+     "public_start": "2027-01-05T23:00:00Z",
+     "presales": [
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-05T21:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0F006590DA226AC9/staticImage?type=png&systemId=HOST",
+     "genre": "Pop / Electro Pop",
+     "ticket_limit": "Please note: There is a ticket limit of 8 tickets per person and per credit card on this event.",
+     "limit_n": 8,
+     "please_note": "",
+     "info": "HaiLai AhMu ?Let?s Meet? 2027 North American Concert Tour Across mountains and oceans, nothing compares to meeting in person. Known for his distinctive, soulful voice and heartfelt storytelling, Chinese singer-songwriter HaiLai AhMu has touched countless hearts with songs of love, longing, dreams, and life's journeys. Following his successful ?Let?s Meet? Concert Tour across more than 40 cities in China, HaiLai AhMu will bring his acclaimed tour to North America in February 2027, performing in Atlantic City and Southern California. Featuring beloved hits such as ?????,? ??????,? ?????,? ????,?",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Artist Presale",
+     "labels": [
+      "Artist Presale"
+     ],
+     "start": "2027-01-05T21:00:00Z",
+     "shows": [
+      "vvG1HZ__dQFJla"
+     ]
+    },
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-05T23:00:00Z",
+     "shows": [
+      "vvG1HZ__dQFJla"
+     ]
+    }
+   ],
+   "next_start": "2027-01-05T21:00:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "vv1AeZkpdGkdKHXHB",
+     "name": "HaiLai AhMu Let's Meet Concert",
+     "date": "2027-02-13",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/hailai-ahmu-lets-meet-concert-atlantic-city-new-jersey-02-13-2027/event/02006583D3F3EF3A",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:05:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAkoaU",
+     "name": "HaiLai AhMu (21+ Event)",
+     "date": "2027-02-20",
+     "venue": "Yaamava Theater",
+     "city": "Highland",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkoaU",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1HZ__dQFJla",
+     "name": "Hailai Ahmu : Let's meet Concert",
+     "date": "2027-02-24",
+     "venue": "McCaw Hall",
+     "city": "Seattle",
+     "state": "WA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/hailai-ahmu-lets-meet-concert-seattle-washington-02-24-2027/event/0F006590DA226AC9",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-05T23:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": "2026-12-29T02:58:12.607681+00:00"
+    }
+   ]
+  },
+  {
+   "artist": "Vince Gill",
+   "artist_id": "K8vZ917117f",
+   "artist_upcoming": 2,
+   "spotify_url": "https://open.spotify.com/artist/3IhWQSrLj8EJjdvjFTpCyo",
+   "mbid": "ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+   "shows": [
+    {
+     "id": "rZ7HnEZ1A4ApfK",
+     "name": "A Gill Family Celebration with Vince Gill, Amy Grant, Corrina & Jenny Gill A Benefit for Alive Hospice",
+     "artist": "Vince Gill",
+     "artist_id": "K8vZ917117f",
+     "artist_upcoming": 2,
+     "spotify_url": "https://open.spotify.com/artist/3IhWQSrLj8EJjdvjFTpCyo",
+     "mbid": "ec37ecfe-65b4-49a4-83c7-ee1ccaeec2e3",
+     "date": "2027-01-13",
+     "time": "21:00:00",
+     "venue": "The Bluebird Cafe",
+     "city": "Nashville",
+     "state": "TN",
+     "url": "https://www.ticketweb.com/event/a-gill-family-celebration-with-the-bluebird-cafe-tickets/15156513",
+     "public_start": "2027-01-06T14:00:00Z",
+     "presales": [],
+     "seatmap": "",
+     "genre": "Country",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "***Please note, when you make a reservation at The Bluebird Cafe, you are agreeing to the following terms & conditions: - Ticket reservations at The Bluebird Cafe are an agreement to pay the cover charge and applicable taxes/fees and to meet the $15.00 per seat food and/or drink minimum. - If you are a no show, we reserve the right to charge your credit card for the $15.00 minimum for each seat in your reservation. - Ticket reservations are for your personal use. They are NOT transferrable and NOT for resale! We perform random I.D. checks and the name on the reservation must match the name on ",
+     "info": "There are 18 tables, 8 bar seats and 8 church pew seats available for reservation. The remaining pew seats for this show are not reserved in advance. These seats are available on a first come/first served basis when doors open. Ticket reservations at The Bluebird Cafe are an agreement to pay the cover charge and applicable taxes/fees and to meet the $15.00 per seat food and/or drink minimum. There is a 6 seat maximum per ticket order. Note: When making reservations, choose the table you would like and then add the number of seats you need to your cart by using the + button. You are NOT reservi",
+     "safetix": false,
+     "all_in": false,
+     "face_min": 147.05,
+     "face_max": 147.05
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-06T14:00:00Z",
+     "shows": [
+      "rZ7HnEZ1A4ApfK"
+     ]
+    }
+   ],
+   "next_start": "2027-01-06T14:00:00Z",
+   "score": 20,
+   "reasons": [
+    "2.8M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 2800000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "rZ7HnEZ1A4ApfK",
+     "name": "A Gill Family Celebration with Vince Gill, Amy Grant, Corrina & Jenny Gill A Benefit for Alive Hospice",
+     "date": "2027-01-13",
+     "venue": "The Bluebird Cafe",
+     "city": "Nashville",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketweb.com/event/a-gill-family-celebration-with-the-bluebird-cafe-tickets/15156513",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-06T14:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAkAjV",
+     "name": "Grand Ole Opry: Austin City Limits on Tour",
+     "date": "2027-02-25",
+     "venue": "Grand Ole Opry House",
+     "city": "Nashville",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAjV",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "The Mountain Jam Band",
+   "artist_id": "K8vZ917jLRf",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "k7vGF__H7_HJN",
+     "name": "The Mountain Jam Band",
+     "artist": "The Mountain Jam Band",
+     "artist_id": "K8vZ917jLRf",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-27",
+     "time": "19:00:00",
+     "venue": "The Stone Pony",
+     "city": "Asbury Park",
+     "state": "NJ",
+     "url": "https://www.ticketmaster.com/the-mountain-jam-band-asbury-park-new-jersey-02-27-2027/event/0000659F0467C9A3",
+     "public_start": "2027-01-06T15:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0000659F0467C9A3/staticImage?type=png&systemId=HOST",
+     "genre": "",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "",
+     "info": "ALL AGE SHOW DOORS 7:00 PM The Mountain Jam Band brings the music of the Allman Brothers Band to life with high-energy jams, deep improvisation and a journey through every era of the ABB. MJB features dual lead guitars, double drums and soulful vocals, MJB explores every era of the Allman Brothers Band while weaving in Allmans-adjacent favorites from Tedeschi Trucks Band, Derek & The Dominos and more.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-06T15:00:00Z",
+     "shows": [
+      "k7vGF__H7_HJN"
+     ]
+    }
+   ],
+   "next_start": "2027-01-06T15:00:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "k7vGF__H7_HJN",
+     "name": "The Mountain Jam Band",
+     "date": "2027-02-27",
+     "venue": "The Stone Pony",
+     "city": "Asbury Park",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/the-mountain-jam-band-asbury-park-new-jersey-02-27-2027/event/0000659F0467C9A3",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-06T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Engelbert Humperdinck",
+   "artist_id": "K8vZ9171360",
+   "artist_upcoming": 5,
+   "spotify_url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm?autoplay=true",
+   "mbid": "30060b66-4ed3-47a5-89d7-cb4f13437441",
+   "shows": [
+    {
+     "id": "vv17FZ__GkwODPnN",
+     "name": "Engelbert Humperdinck",
+     "artist": "Engelbert Humperdinck",
+     "artist_id": "K8vZ9171360",
+     "artist_upcoming": 5,
+     "spotify_url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm?autoplay=true",
+     "mbid": "30060b66-4ed3-47a5-89d7-cb4f13437441",
+     "date": "2027-03-13",
+     "time": "20:00:00",
+     "venue": "Golden Nugget",
+     "city": "Atlantic City",
+     "state": "NJ",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-atlantic-city-new-jersey-03-13-2027/event/0200659CA0EE5AA3",
+     "public_start": "2027-01-08T15:00:00Z",
+     "presales": [
+      {
+       "label": "Presale",
+       "start": "2027-01-06T15:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0200659CA0EE5AA3/staticImage?type=png&systemId=HOST",
+     "genre": "Pop / Adult Contemporary",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Presale",
+     "labels": [
+      "Presale"
+     ],
+     "start": "2027-01-06T15:00:00Z",
+     "shows": [
+      "vv17FZ__GkwODPnN"
+     ]
+    },
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-08T15:00:00Z",
+     "shows": [
+      "vv17FZ__GkwODPnN"
+     ]
+    }
+   ],
+   "next_start": "2027-01-06T15:00:00Z",
+   "score": 30,
+   "reasons": [
+    "3.3M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 3300000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "k7v1AkpeJ6ZA8Fk57",
+     "name": "Engelbert Humperdinck",
+     "date": "2027-03-12",
+     "venue": "Bergen Performing Arts Center",
+     "city": "Englewood",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-englewood-new-jersey-03-12-2027/event/00006582987F75A3",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17FZ__GkwODPnN",
+     "name": "Engelbert Humperdinck",
+     "date": "2027-03-13",
+     "venue": "Golden Nugget",
+     "city": "Atlantic City",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-atlantic-city-new-jersey-03-13-2027/event/0200659CA0EE5AA3",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-08T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": "2026-12-28T19:02:23.355958+00:00"
+    },
+    {
+     "id": "1AvjZ_3GkTRRIwn",
+     "name": "Engelbert Humperdinck: The Limited Edition Tour 2027",
+     "date": "2027-04-17",
+     "venue": "Westgate Las Vegas International Theater",
+     "city": "Las Vegas ",
+     "state": "NV",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-the-limited-edition-tour-las-vegas-nevada-04-17-2027/event/1700652FEFBE8CAA",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-25T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vYZ_u6P7Ev_",
+     "name": "Engelbert Humperdinck - The Celebration Tour 2026",
+     "date": "2027-07-18",
+     "venue": "California Theatre",
+     "city": "San Jose",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-the-celebration-tour-2026-san-jose-california-07-18-2027/event/1C0064D1E5127059",
+     "seller": "Ticketmaster",
+     "sale": "2026-06-26T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvjZ_3GkTRYzwR",
+     "name": "Engelbert Humperdinck: The Limited Edition Tour 2027",
+     "date": "2027-10-30",
+     "venue": "Westgate Las Vegas International Theater",
+     "city": "Las Vegas ",
+     "state": "NV",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/engelbert-humperdinck-the-limited-edition-tour-las-vegas-nevada-10-30-2027/event/1700652FEFC38CAF",
+     "seller": "Ticketmaster",
+     "sale": "2026-09-25T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Bonnie Raitt",
+   "artist_id": "K8vZ9171Gqf",
+   "artist_upcoming": 22,
+   "spotify_url": "https://open.spotify.com/artist/4KDyYWR7IpxZ7xrdYbKrqY",
+   "mbid": "0f0da09c-3940-4cb5-879f-4cea28907810",
+   "shows": [
+    {
+     "id": "vvG1IZ_bpqoduy",
+     "name": "Bonnie Raitt: Live 2027",
+     "artist": "Bonnie Raitt",
+     "artist_id": "K8vZ9171Gqf",
+     "artist_upcoming": 22,
+     "spotify_url": "https://open.spotify.com/artist/4KDyYWR7IpxZ7xrdYbKrqY",
+     "mbid": "0f0da09c-3940-4cb5-879f-4cea28907810",
+     "date": "2027-04-11",
+     "time": "19:30:00",
+     "venue": "Humphreys Concerts By the Bay",
+     "city": "San Diego",
+     "state": "CA",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-san-diego-california-04-11-2027/event/0A0065859D443379",
+     "public_start": "2027-01-08T18:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0A0065859D443379/staticImage?type=png&systemId=HOST",
+     "genre": "Rock / Pop",
+     "ticket_limit": "There is an overall 4 ticket limit for this event.",
+     "limit_n": 4,
+     "please_note": "Humphreys is a cashless venue. Humphreys Concerts offers 3 Hotel & Dinner packages which include dinner for 2 in Humphreys restaurant before the show, 2 premium seats for the concert, and a suite, junior suite or room at Humphreys Half Moon Inn on the night of the show. Packages are sold in pairs and built for 2 people. Suite packages include seats in row 1. Jr Suite packages in row 2 center section. Room packages includes seats in rows 3 - 5, center section. These packages are sold online at Ticketmaster.com and in person at Humphreys Box Office. None of the rooms face the concert venue. Afte",
+     "info": "This is a reserved seated show. Doors open at 6:30pm. Show time is 7:30pm. All guests will be wanded with metal detecting devices by security prior to entry. All bags are subject to search by security. Bags larger than 12 x 12 x 6 are prohibited. Backpacks are not allowed. No food or beverages may be brought into the venue. Umbrellas, cameras, and recording devices are strictly prohibited. Tickets are required for all ages. No lap-sitting allowed. There is no exit and re-entry into the venue. Smoking, including e-cigarettes is prohibited. Any and all information listed herein is subject to cha",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-08T18:00:00Z",
+     "shows": [
+      "vvG1IZ_bpqoduy"
+     ]
+    }
+   ],
+   "next_start": "2027-01-08T18:00:00Z",
+   "score": 20,
+   "reasons": [
+    "2.4M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 2400000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "Z7r9jZ1AAkf8x",
+     "name": "Bonnie Raitt - Ages 5 and Up. Minors (Ages 5-17) must be accompanied with an adult over 21",
+     "date": "2027-04-02",
+     "venue": "Fantasy Springs Resort Casino",
+     "city": "Indio",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkf8x",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": true,
+     "added_at": "2026-12-31T17:54:43.731428+00:00"
+    },
+    {
+     "id": "1A_ZkpFGkeS40nl",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-03",
+     "venue": "Findlay Toyota Center",
+     "city": "Prescott Valley",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-prescott-valley-arizona-04-03-2027/event/19006588B3564AAB",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1A_ZkpdGkdBsygQ",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-05",
+     "venue": "Linda Ronstadt Music Hall",
+     "city": "Tucson",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-tucson-arizona-04-05-2027/event/19006583FAC79D5A",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1iZ_bLOWNu6",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-08",
+     "venue": "Terrace Theater - Long Beach Convention and Entertainment Center",
+     "city": "Long Beach",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-long-beach-california-04-08-2027/event/0B006587E0F63347",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1IZ_bphWd1O",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-10",
+     "venue": "Humphreys Concerts By the Bay",
+     "city": "San Diego",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-san-diego-california-04-10-2027/event/0A0065859BF432A0",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1IZ_bpqoduy",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-11",
+     "venue": "Humphreys Concerts By the Bay",
+     "city": "San Diego",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-san-diego-california-04-11-2027/event/0A0065859D443379",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-08T18:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1IZ_bNYFGea",
+     "name": "Bonnie Raitt: Live 2027",
+     "date": "2027-04-15",
+     "venue": "Neal S Blaisdell Concert Hall",
+     "city": "Honolulu",
+     "state": "HI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-live-2027-honolulu-hawaii-04-15-2027/event/0A006588F020C089",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T20:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7v17_9qMG7twoG",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-03",
+     "venue": "Kodak Center",
+     "city": "Rochester",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-rochester-new-york-06-03-2027/event/0000657777A7244C",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7vGF_9Eay16y",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-04",
+     "venue": "The Event Center at Turning Stone Resort Casino",
+     "city": "Verona",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-verona-new-york-06-04-2027/event/00006579C9E4A1F9",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AeZk4zGkdjtQx4",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-06",
+     "venue": "Hershey Theatre",
+     "city": "Hershey",
+     "state": "PA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-hershey-pennsylvania-06-06-2027/event/02006578DCA5A895",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5diZ_9x7EoIN",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-08",
+     "venue": "Beacon Theatre",
+     "city": "New York",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-new-york-new-york-06-08-2027/event/3B006578849D1A23",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5diZ_9x7nvII",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-09",
+     "venue": "Beacon Theatre",
+     "city": "New York",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-new-york-new-york-06-09-2027/event/3B00657884A81A28",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAIQv",
+     "name": "Bonnie Raitt w/ Bruce Hornsby & the Noisemakers",
+     "date": "2027-06-16",
+     "venue": "Freeman Arts Pavilion",
+     "city": "Selbyville",
+     "state": "DE",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIQv",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7vGF_9NPDiCU",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-18",
+     "venue": "Bethel Woods Center for the Arts",
+     "city": "Bethel",
+     "state": "NY",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-bethel-new-york-06-18-2027/event/00006578E5EEC3B6",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AeZk4yGkd7GMbO",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-19",
+     "venue": "PNC Bank Arts Center",
+     "city": "Holmdel",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-holmdel-new-jersey-06-19-2027/event/02006579C4337620",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AeZk4gGkdTM6x0",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-22",
+     "venue": "The Met Presented by Highmark",
+     "city": "Philadelphia",
+     "state": "PA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-philadelphia-pennsylvania-06-22-2027/event/02006575FFDC78A4",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vVZ_93YbKL8",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-24",
+     "venue": "Hartford HealthCare Amphitheater",
+     "city": "Bridgeport",
+     "state": "CT",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-bridgeport-connecticut-06-24-2027/event/1D006574B06137D0",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAyb0",
+     "name": "Bonnie Raitt w/ Bruce Hornsby & the Noisemakers",
+     "date": "2027-06-26",
+     "venue": "Tanglewood: Koussevitzky Music Shed",
+     "city": "Lenox",
+     "state": "MA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyb0",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1k7Z_9CKG7XQ64",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-27",
+     "venue": "BankNH Pavilion",
+     "city": "Gilford",
+     "state": "NH",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-gilford-new-hampshire-06-27-2027/event/0100657393F9A1D5",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AvZk4zGkdx1XA_",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-06-30",
+     "venue": "Leader Bank Pavilion",
+     "city": "Boston",
+     "state": "MA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-boston-massachusetts-06-30-2027/event/01006578E22BE159",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv177Z_pGkYOEHL_",
+     "name": "Bonnie Raitt with special guest Bruce Hornsby & The Noisemakers",
+     "date": "2027-07-02",
+     "venue": "Maine Savings Amphitheater",
+     "city": "Bangor",
+     "state": "ME",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bonnie-raitt-with-special-guest-bruce-bangor-maine-07-02-2027/event/0100656C209FC7D9",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAIQe",
+     "name": "Bonnie Raitt w/ Bruce Hornsby & the Noisemakers",
+     "date": "2027-07-03",
+     "venue": "Shelburne Museum",
+     "city": "Shelburne",
+     "state": "VT",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIQe",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Let's Be Frank",
+   "artist_id": "K8vZ917xhB7",
+   "artist_upcoming": 1,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "16vZZ_90KG7HgH_",
+     "name": "Moonlight & Martinis: A Valentine's Celebration Of Frank Sinatra",
+     "artist": "Let's Be Frank",
+     "artist_id": "K8vZ917xhB7",
+     "artist_upcoming": 1,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-02-13",
+     "time": "21:00:00",
+     "venue": "JW Marriott",
+     "city": "Minett",
+     "state": "ON",
+     "url": "https://www.ticketmaster.ca/moonlight-martinis-a-valentines-celebration-of-minett-ontario-02-13-2027/event/1000657913F35F19",
+     "public_start": "2027-01-10T15:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/1000657913F35F19/staticImage?type=png&systemId=HOST",
+     "genre": "",
+     "ticket_limit": "There is a ticket limit of 8 tickets for this event.",
+     "limit_n": 8,
+     "please_note": "Venue Capacity 350.",
+     "info": "Join acclaimed vocalist Christopher Plock and his incredible 10-piece backing band for Moonlight & Martinis: A Valentine's Celebration of Frank Sinatra on Saturday, February 13th. Featuring beloved classics including Fly Me to the Moon, My Way, New York, New York, and more, this unforgettable concert pays tribute to one of music's greatest legends. Enjoy an elegant evening of world-class entertainment at the JW Marriott The Rosseau Muskoka Resort & Spa.",
+     "safetix": true,
+     "all_in": false,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-10T15:00:00Z",
+     "shows": [
+      "16vZZ_90KG7HgH_"
+     ]
+    }
+   ],
+   "next_start": "2027-01-10T15:00:00Z",
+   "score": 0,
+   "reasons": [
+    "7 Deezer fans"
+   ],
+   "deezer_fans": 7,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "16vZZ_90KG7HgH_",
+     "name": "Moonlight & Martinis: A Valentine's Celebration Of Frank Sinatra",
+     "date": "2027-02-13",
+     "venue": "JW Marriott",
+     "city": "Minett",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/moonlight-martinis-a-valentines-celebration-of-minett-ontario-02-13-2027/event/1000657913F35F19",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-10T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Valspar Championship",
+   "artist_id": "K8vZ917pKa0",
+   "artist_upcoming": 5,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vvG1VZ_fWdbyam",
+     "name": "Valspar Championship vs. Russell Dickerson",
+     "artist": "Valspar Championship",
+     "artist_id": "K8vZ917pKa0",
+     "artist_upcoming": 5,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-05-08",
+     "time": null,
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "url": "https://www.ticketmaster.com/valspar-championship-vs-russell-dickerson-palm-harbor-florida-05-08-2027/event/0D00654F4363926E",
+     "public_start": "2027-01-12T15:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0D00654F4363926E/staticImage?type=png&systemId=HOST",
+     "genre": "Golf / PGA Tour",
+     "ticket_limit": "There is an overall 10 ticket limit for this event.",
+     "limit_n": 10,
+     "please_note": "",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-12T15:00:00Z",
+     "shows": [
+      "vvG1VZ_fWdbyam"
+     ]
+    }
+   ],
+   "next_start": "2027-01-12T15:00:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vvG1VZ_fWdp_ap",
+     "name": "Valspar Championship",
+     "date": "2027-05-05",
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/valspar-championship-palm-harbor-florida-05-05-2027/event/0D00654F43599256",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-12T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ_fWd9aar",
+     "name": "Valspar Championship",
+     "date": "2027-05-06",
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/valspar-championship-palm-harbor-florida-05-06-2027/event/0D00654F435C925E",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-12T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ_fWd9yaI",
+     "name": "Valspar Championship",
+     "date": "2027-05-07",
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/valspar-championship-palm-harbor-florida-05-07-2027/event/0D00654F435F9268",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-12T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ_fWdbyam",
+     "name": "Valspar Championship vs. Russell Dickerson",
+     "date": "2027-05-08",
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/valspar-championship-vs-russell-dickerson-palm-harbor-florida-05-08-2027/event/0D00654F4363926E",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-12T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1VZ_fWd_taS",
+     "name": "Valspar Championship",
+     "date": "2027-05-09",
+     "venue": "Innisbrook Resort & Golf Club",
+     "city": "Palm Harbor",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/valspar-championship-palm-harbor-florida-05-09-2027/event/0D00654F43669273",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-12T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Udit Narayan",
+   "artist_id": "K8vZ917oqc7",
+   "artist_upcoming": 4,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vv17fZ_bGkRYap-o",
+     "name": "Udit Narayan & Aditya Narayan: Legacy to Next Level 2027",
+     "artist": "Udit Narayan",
+     "artist_id": "K8vZ917oqc7",
+     "artist_upcoming": 4,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-03-26",
+     "time": "19:00:00",
+     "venue": "Mershon Auditorium",
+     "city": "Columbus",
+     "state": "OH",
+     "url": "https://www.ticketmaster.com/udit-narayan-aditya-narayan-legacy-to-columbus-ohio-03-26-2027/event/0500658BF0256851",
+     "public_start": "2027-01-15T15:00:00Z",
+     "presales": [
+      {
+       "label": "Early Bird Offer",
+       "start": "2026-12-17T15:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Presale Offer",
+       "start": "2026-12-15T15:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Venue Presale",
+       "start": "2026-12-15T15:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0500658BF0256851/staticImage?type=png&systemId=HOST",
+     "genre": "World",
+     "ticket_limit": "Please note: There is a ticket limit of 8 tickets per person and per credit card on this event.",
+     "limit_n": 8,
+     "please_note": "Please be advised: There is not an elevator to the balcony. Patrons will need to climb stairs to reach the balcony. Bags are generally NOT permitted with the exceptions for medical bags, diaper bags OR clutches no larger than 8x5x1. Bags will be screened via a designated line at entry.",
+     "info": "",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-15T15:00:00Z",
+     "shows": [
+      "vv17fZ_bGkRYap-o"
+     ]
+    }
+   ],
+   "next_start": "2027-01-15T15:00:00Z",
+   "score": 30,
+   "reasons": [
+    "67.9K Deezer fans"
+   ],
+   "deezer_fans": 67887,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "vv17fZ_bGkRYap-o",
+     "name": "Udit Narayan & Aditya Narayan: Legacy to Next Level 2027",
+     "date": "2027-03-26",
+     "venue": "Mershon Auditorium",
+     "city": "Columbus",
+     "state": "OH",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/udit-narayan-aditya-narayan-legacy-to-columbus-ohio-03-26-2027/event/0500658BF0256851",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-15T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvZZ_bGklC7bIu",
+     "name": "Udit & Aditya Narayan Legacy",
+     "date": "2027-03-27",
+     "venue": "The Theatre at Great Canadian Toronto",
+     "city": "Toronto",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/udit-aditya-narayan-legacy-toronto-ontario-03-27-2027/event/1000658ACE118A0D",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-13T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1AvZk4sGkdpBjul",
+     "name": "Udit Narayan & Aditya Narayan",
+     "date": "2027-04-03",
+     "venue": "Lynn Auditorium",
+     "city": "Lynn",
+     "state": "MA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/udit-narayan-aditya-narayan-lynn-massachusetts-04-03-2027/event/01006571D6E9C36B",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-23T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7vGF_9N3AQfn",
+     "name": "Udit Narayan",
+     "date": "2027-04-09",
+     "venue": "New Jersey Performing Arts Center",
+     "city": "Newark",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/udit-narayan-newark-new-jersey-04-09-2027/event/00006578D215A52A",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Mad With Power",
+   "artist_id": "K8vZ917hCu0",
+   "artist_upcoming": 3,
+   "spotify_url": "",
+   "mbid": "",
+   "shows": [
+    {
+     "id": "vv1A6Zk4VGke0-fVJ",
+     "name": "2-Day Pass: Mad With Power Fest",
+     "artist": "Mad With Power",
+     "artist_id": "K8vZ917hCu0",
+     "artist_upcoming": 3,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-05-21",
+     "time": null,
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "url": "https://www.ticketmaster.com/2day-pass-mad-with-power-fest-madison-wisconsin-05-21-2027/event/07006574A4854D26",
+     "public_start": "2027-01-15T16:00:00Z",
+     "presales": [
+      {
+       "label": "Patreon Presale",
+       "start": "2026-11-28T01:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/07006574A4854D26/staticImage?type=png&systemId=HOST",
+     "genre": "Metal / Nu-Metal",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "Pass is good for both May 21 and May 22. Doors open at 4:00 pm. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. Tickets can be purchased online up to the event start time. Once the event has started, if tickets are still available, they can be purchased at the Sylvee box office. Please vi",
+     "info": "Doors at 4:00 pm | Show at 4:30 pm Pass is good for both May 21 and May 22. Lineup subject to change due to acts of God/Devil, drummer spontaneous explosion, band running out of quarters, etc. etc. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. All General Admission Tickets are good for ",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    },
+    {
+     "id": "vv1A6Zk4VGke0r7V_",
+     "name": "Mad With Power Fest",
+     "artist": "Mad With Power",
+     "artist_id": "K8vZ917hCu0",
+     "artist_upcoming": 3,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-05-21",
+     "time": "16:30:00",
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "url": "https://www.ticketmaster.com/mad-with-power-fest-madison-wisconsin-05-21-2027/event/07006574A4784D19",
+     "public_start": "2027-01-15T16:00:00Z",
+     "presales": [
+      {
+       "label": "Patreon Presale",
+       "start": "2026-11-28T01:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/07006574A4784D19/staticImage?type=png&systemId=HOST",
+     "genre": "Metal / Nu-Metal",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "Doors open at 4:00 pm. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. Tickets can be purchased online up to the event start time. Once the event has started, if tickets are still available, they can be purchased at the Sylvee box office. Please visit the [Mad With Power website](https://",
+     "info": "Doors at 4:00 pm | Show at 4:30 pm Lineup subject to change due to acts of God/Devil, drummer spontaneous explosion, band running out of quarters, etc. etc. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. All General Admission Tickets are good for the standing General Admission Floor and ",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    },
+    {
+     "id": "vv1A6Zk4VGke0L0VO",
+     "name": "Mad With Power Fest",
+     "artist": "Mad With Power",
+     "artist_id": "K8vZ917hCu0",
+     "artist_upcoming": 3,
+     "spotify_url": "",
+     "mbid": "",
+     "date": "2027-05-22",
+     "time": "16:30:00",
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "url": "https://www.ticketmaster.com/mad-with-power-fest-madison-wisconsin-05-22-2027/event/07006574A47E4D20",
+     "public_start": "2027-01-15T16:00:00Z",
+     "presales": [
+      {
+       "label": "Patreon Presale",
+       "start": "2026-11-28T01:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/07006574A47E4D20/staticImage?type=png&systemId=HOST",
+     "genre": "Metal / Nu-Metal",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "Doors open at 4:00 pm. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. Tickets can be purchased online up to the event start time. Once the event has started, if tickets are still available, they can be purchased at the Sylvee box office. Please visit the [Mad With Power website](https://",
+     "info": "Doors at 4:00 pm | Show at 4:30 pm Lineup subject to change due to acts of God/Devil, drummer spontaneous explosion, band running out of quarters, etc. etc. CASHLESS VENUE - The Sylvee services all credit and debit payments only. No cash accepted. Bags (max size 12\" x 6\" x 12\") are allowed and will be searched upon entry. Exceptions will be made for necessary medical equipment and bags for nursing mothers. We encourage you to pack light with only the necessities to make the entry process as smooth as possible. All General Admission Tickets are good for the standing General Admission Floor and ",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-15T16:00:00Z",
+     "shows": [
+      "vv1A6Zk4VGke0-fVJ",
+      "vv1A6Zk4VGke0L0VO",
+      "vv1A6Zk4VGke0r7V_"
+     ]
+    }
+   ],
+   "next_start": "2027-01-15T16:00:00Z",
+   "score": 0,
+   "reasons": [],
+   "deezer_fans": null,
+   "tour_status": "new",
+   "all_shows": [
+    {
+     "id": "vv1A6Zk4VGke0-fVJ",
+     "name": "2-Day Pass: Mad With Power Fest",
+     "date": "2027-05-21",
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/2day-pass-mad-with-power-fest-madison-wisconsin-05-21-2027/event/07006574A4854D26",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-15T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1A6Zk4VGke0r7V_",
+     "name": "Mad With Power Fest",
+     "date": "2027-05-21",
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/mad-with-power-fest-madison-wisconsin-05-21-2027/event/07006574A4784D19",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-15T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1A6Zk4VGke0L0VO",
+     "name": "Mad With Power Fest",
+     "date": "2027-05-22",
+     "venue": "The Sylvee",
+     "city": "Madison",
+     "state": "WI",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/mad-with-power-fest-madison-wisconsin-05-22-2027/event/07006574A47E4D20",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-15T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "Bon Jovi",
+   "artist_id": "K8vZ9171u7f",
+   "artist_upcoming": 18,
+   "spotify_url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp?autoplay=true",
+   "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+   "shows": [
+    {
+     "id": "1AvfZ_9GkDXYDa6",
+     "name": "Bon Jovi",
+     "artist": "Bon Jovi",
+     "artist_id": "K8vZ9171u7f",
+     "artist_upcoming": 18,
+     "spotify_url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp?autoplay=true",
+     "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+     "date": "2027-07-17",
+     "time": "18:00:00",
+     "venue": "Nationals Park",
+     "city": "Washington",
+     "state": "DC",
+     "url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
+     "public_start": "2027-01-29T15:00:00Z",
+     "presales": [
+      {
+       "label": "Fan Club Presale",
+       "start": "2027-01-27T13:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-27T15:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Sirius XM Presale",
+       "start": "2027-01-28T15:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "",
+     "genre": "Rock / Pop",
+     "ticket_limit": "There is an overall 8 ticket limit for this event.",
+     "limit_n": 8,
+     "please_note": "All sales final. All acts subject to change at any time without notice.",
+     "info": "There is some amount of netting or screening in front of the following seating sections: Sections A-E and Sections 109-135 Netting obstruction is minimal. There are NO REFUNDS for the netting.",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null,
+     "seller": "SeatGeek"
+    },
+    {
+     "id": "G5viZ_bk7D0nm",
+     "name": "Bon Jovi: Forever Tour",
+     "artist": "Bon Jovi",
+     "artist_id": "K8vZ9171u7f",
+     "artist_upcoming": 18,
+     "spotify_url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp?autoplay=true",
+     "mbid": "5dcdb5eb-cb72-4e6e-9e63-b7bace604965",
+     "date": "2027-07-31",
+     "time": "18:30:00",
+     "venue": "Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-2027-07-31-6-30-pm/concert/18867397",
+     "public_start": "2027-01-29T16:00:00Z",
+     "presales": [
+      {
+       "label": "Fan Club Presale",
+       "start": "2027-01-27T14:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Artist Presale",
+       "start": "2027-01-27T16:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Live Nation Presale",
+       "start": "2027-01-28T16:00:00Z",
+       "url": "",
+       "description": ""
+      },
+      {
+       "label": "Sirius XM Presale",
+       "start": "2027-01-28T16:00:00Z",
+       "url": "",
+       "description": ""
+      }
+     ],
+     "seatmap": "",
+     "genre": "Rock / Pop",
+     "ticket_limit": "",
+     "limit_n": null,
+     "please_note": "",
+     "info": "",
+     "safetix": false,
+     "all_in": false,
+     "face_min": null,
+     "face_max": null,
+     "seller": "SeatGeek"
+    }
+   ],
+   "sales": [],
+   "next_start": "2027-01-27T13:00:00Z",
+   "score": 60,
+   "reasons": [
+    "36.3M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 36300000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "1AefZ_fGkXe60v9",
+     "name": "Bon Jovi - The Forever Tour 2027",
+     "date": "2027-03-04",
+     "venue": "Marvel Stadium",
+     "city": "Docklands",
+     "state": "VIC",
+     "country": "AU",
+     "url": "https://www.ticketmaster.com.au/bon-jovi-the-forever-tour-2027-docklands-04-03-2027/event/2500654F821E4057",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-23T02:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z698xZbpZ1k_afEZF",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-01",
+     "venue": "Goffertpark",
+     "city": "Nijmegen",
+     "state": "",
+     "country": "NL",
+     "url": "https://www.ticketmaster.nl/event/bon-jovi-forever-tour-tickets/649527008?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "Z698xZC2Z1kOVAxO_",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-08",
+     "venue": "",
+     "city": "D\u00fcsseldorf",
+     "state": "",
+     "country": "DE",
+     "url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/834162819?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "Z698xZ5rZ1kfvuUba",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-11",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "state": "",
+     "country": "AT",
+     "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "Z698xZ5rZ1kQb7-ZK",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-13",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "state": "",
+     "country": "AT",
+     "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-07T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "Z698xZC2Z1k4M_JOp",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-16",
+     "venue": "Allianz Arena",
+     "city": "Munich",
+     "state": "",
+     "country": "DE",
+     "url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/577666816?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "Z698xZC2Z1kpF4b79",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-06-18",
+     "venue": "Allianz Arena",
+     "city": "Munich",
+     "state": "",
+     "country": "DE",
+     "url": "https://www.ticketmaster.de/event/bon-jovi-forever-tour-tickets/588558117?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "1AMZk4oGkdT-zkr",
+     "name": "Amex Presents BST Hyde Park - Bon Jovi - Ultimate Bar Packages",
+     "date": "2027-06-24",
+     "venue": "Hyde Park",
+     "city": "London",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/amex-presents-bst-hyde-park-bon-london-24-06-2027/event/37006551FF87819E",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-23T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AdjZ_fGkUq9ee5",
+     "name": "American Express Presents BST Hyde Park - Bon Jovi",
+     "date": "2027-06-24",
+     "venue": "Hyde Park",
+     "city": "London",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/american-express-presents-bst-hyde-park-london-24-06-2027/event/3700654D9D5C208B",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-23T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "k7vGF_4eVgQWY",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-07-15",
+     "venue": "MetLife Stadium",
+     "city": "East Rutherford",
+     "state": "NJ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-east-rutherford-new-jersey-07-15-2027/event/00006550B4D5AF70",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-30T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvfZ_9GkDXYDa6",
+     "name": "Bon Jovi",
+     "date": "2027-07-17",
+     "venue": "Nationals Park",
+     "city": "Washington",
+     "state": "DC",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-washington-district-of-columbia-07-17-2027/event/1500657EFEC3B247",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-29T15:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "vv178Z_fGkH_N5TD",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-07-21",
+     "venue": "Soldier Field",
+     "city": "Chicago",
+     "state": "IL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-chicago-illinois-07-21-2027/event/0400654F198CBFFB",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-30T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1zZ_99ZSbR9",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-07-24",
+     "venue": "Truist Park",
+     "city": "Atlanta",
+     "state": "GA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
+     "seller": "Ticketmaster",
+     "sale": null,
+     "status": "tba",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "vv1AvZk48Gke-15d8",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-07-28",
+     "venue": "Gillette Stadium",
+     "city": "Foxborough",
+     "state": "MA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-foxborough-massachusetts-07-28-2027/event/01006550A128B0D0",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-30T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_bk7D0nm",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-07-31",
+     "venue": "Nissan Stadium",
+     "city": "Nashville",
+     "state": "TN",
+     "country": "US",
+     "url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-2027-07-31-6-30-pm/concert/18867397",
+     "seller": "SeatGeek",
+     "sale": "2027-01-29T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": "2026-12-31T01:03:12.764623+00:00"
+    },
+    {
+     "id": "1a8Zk48Je1ZZe8k",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-08-04",
+     "venue": "Rogers Stadium",
+     "city": "Toronto",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/bon-jovi-forever-tour-toronto-ontario-08-04-2027/event/10006550982280F5",
+     "seller": "Ticketmaster",
+     "sale": "2026-10-30T14:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AvZZ_4Gki76MS5",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-08-07",
+     "venue": "Rogers Stadium",
+     "city": "Toronto",
+     "state": "ON",
+     "country": "CA",
+     "url": "https://www.ticketmaster.ca/bon-jovi-forever-tour-toronto-ontario-08-07-2027/event/1000655B041F7CCB",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-13T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv1kv8vP_ZGA5o3Gv",
+     "name": "Bon Jovi: Forever Tour",
+     "date": "2027-10-02",
+     "venue": "Notre Dame Stadium",
+     "city": "South Bend",
+     "state": "IN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-south-bend-indiana-10-02-2027/event/050065640B452301",
+     "seller": "Ticketmaster",
+     "sale": "2026-11-13T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  },
+  {
+   "artist": "ZZ Top",
+   "artist_id": "K8vZ91718N0",
+   "artist_upcoming": 32,
+   "spotify_url": "https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN",
+   "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1",
+   "shows": [
+    {
+     "id": "vv17jZ_9GkDkDPip",
+     "name": "ZZ Top",
+     "artist": "ZZ Top",
+     "artist_id": "K8vZ91718N0",
+     "artist_upcoming": 32,
+     "spotify_url": "https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN",
+     "mbid": "a81259a0-a2f5-464b-866e-71220f2739f1",
+     "date": "2027-04-21",
+     "time": "19:00:00",
+     "venue": "Effingham Performance Center",
+     "city": "Effingham",
+     "state": "IL",
+     "url": "https://www.ticketmaster.com/zz-top-effingham-illinois-04-21-2027/event/0700657EC6EE5B16",
+     "public_start": "2027-01-29T16:00:00Z",
+     "presales": [],
+     "seatmap": "https://mapsapi.tmol.io/maps/geometry/3/event/0700657EC6EE5B16/staticImage?type=png&systemId=HOST",
+     "genre": "Rock / Pop",
+     "ticket_limit": "There is an eight (8) ticket limit per person. To make purchases for groups larger than eight (8), please contact the Box Office directly at (217) 540-2788.",
+     "limit_n": 8,
+     "please_note": "Red dot seats displayed on the seating map are resale tickets being offered for sale by other fans, possibly at a price above face value. Lobby doors open @ 6:00 pm. Show starts @ 7:00 pm. Guests entering the Effingham Performance Center for an event may be subjected to a security screening which could include, but is not limited to, pat-downs, bag inspections, and visual inspections.",
+     "info": "?That Little Ol? Band From Texas? has been at it for well over a half century, delivering rock, blues and boogie on the road and in the studio to millions of devoted fans. With iconography as distinctive as their sound, ZZ TOP is virtually synonymous with beards, hotrod cars, spinning guitars and that magic keychain, all of which transcend geography and language. They have sold hundreds of millions of records over the course of their career, have been officially designated as Heroes of The State of Texas, inducted into the Rock and Roll Hall of Fame (by Keith Richards, no less) and have been r",
+     "safetix": true,
+     "all_in": true,
+     "face_min": null,
+     "face_max": null
+    }
+   ],
+   "sales": [
+    {
+     "label": "Public on-sale",
+     "labels": [
+      "Public on-sale"
+     ],
+     "start": "2027-01-29T16:00:00Z",
+     "shows": [
+      "vv17jZ_9GkDkDPip"
+     ]
+    }
+   ],
+   "next_start": "2027-01-29T16:00:00Z",
+   "score": 40,
+   "reasons": [
+    "10.9M Spotify monthly listeners"
+   ],
+   "spotify_listeners": 10900000,
+   "tour_status": "added",
+   "all_shows": [
+    {
+     "id": "G5dIZ_8rnh1wq",
+     "name": "San Antonio Stock Show & Rodeo Semi-Finals followed by ZZ Top",
+     "date": "2027-02-25",
+     "venue": "Frost Bank Center",
+     "city": "San Antonio",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/san-antonio-stock-show-rodeo-semifinals-san-antonio-texas-02-25-2027/event/3A006507AA6CAC9D",
+     "seller": "Ticketmaster",
+     "sale": "2026-08-20T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAVvE",
+     "name": "ZZ Top",
+     "date": "2027-03-05",
+     "venue": "Ruth Finley Person Theater- Luther Burbank Center",
+     "city": "Santa Rosa",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVvE",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vYZ_9n56NRD",
+     "name": "ZZ Top with Sons of Legion & Samantha Fish",
+     "date": "2027-03-06",
+     "venue": "The Venue at Thunder Valley Casino Resort",
+     "city": "Lincoln",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-with-sons-of-legion-lincoln-california-03-06-2027/event/1C00657A8B1E3BFB",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAt78",
+     "name": "ZZ Top",
+     "date": "2027-03-07",
+     "venue": "The Guild Theatre - CA",
+     "city": "Menlo Park",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt78",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAVe9",
+     "name": "ZZ Top",
+     "date": "2027-03-13",
+     "venue": "The Tuacahn Amphitheatre",
+     "city": "Ivins",
+     "state": "UT",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVe9",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vzZ_bJYDnJ2",
+     "name": "ZZ Top",
+     "date": "2027-03-15",
+     "venue": "Kiva Auditorium at the Albuquerque Convention Center",
+     "city": "Albuquerque",
+     "state": "NM",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-albuquerque-new-mexico-03-15-2027/event/1E006589B0EEA98F",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAVeb",
+     "name": "ZZ Top",
+     "date": "2027-03-17",
+     "venue": "Bill Aylor Sr. Memorial Riverstage",
+     "city": "San Angelo",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVeb",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AA7tAg",
+     "name": "ZZ Top",
+     "date": "2027-03-18",
+     "venue": "United Heritage Hall",
+     "city": "Austin",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAg",
+     "seller": "Ticketmaster",
+     "sale": "1900-01-01T06:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5dIZ_9D_Yz3p",
+     "name": "ZZ Top",
+     "date": "2027-03-20",
+     "venue": "McAllen Performing Arts Center",
+     "city": "McAllen",
+     "state": "TX",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-mcallen-texas-03-20-2027/event/3A00657ED9C38496",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1kFOvPqVGA22Fw6",
+     "name": "ZZ Top",
+     "date": "2027-03-24",
+     "venue": "Hard Rock Live Orlando",
+     "city": "Orlando",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-orlando-florida-03-24-2027/event/220065774F3C8C87",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAI-K",
+     "name": "ZZ Top",
+     "date": "2027-03-25",
+     "venue": "St Augustine Amphitheatre",
+     "city": "Saint Augustine",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI-K",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAI_t",
+     "name": "ZZ Top",
+     "date": "2027-03-26",
+     "venue": "Barbara B. Mann Performing Arts Hall",
+     "city": "Fort Myers",
+     "state": "FL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_t",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAtvY",
+     "name": "ZZ Top (21+ Event)",
+     "date": "2027-04-08",
+     "venue": "Live! Event Center - LA",
+     "city": "Bossier City",
+     "state": "LA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtvY",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAsJZ",
+     "name": "ZZ Top (21+ Event)",
+     "date": "2027-04-09",
+     "venue": "Golden Nugget - Lake Charles",
+     "city": "Lake Charles",
+     "state": "LA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsJZ",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_9xR_1-O",
+     "name": "ZZ Top",
+     "date": "2027-04-10",
+     "venue": "IP Casino Resort and Spa",
+     "city": "Biloxi",
+     "state": "MS",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-biloxi-mississippi-04-10-2027/event/1B006578AF64A860",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AOZk4yGkdMdA6x",
+     "name": "ZZ Top",
+     "date": "2027-04-12",
+     "venue": "Montgomery Performing Arts Centre",
+     "city": "Montgomery",
+     "state": "AL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-montgomery-alabama-04-12-2027/event/20006579F70C51E2",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_9xGTkqZ",
+     "name": "ZZ Top",
+     "date": "2027-04-14",
+     "venue": "Tivoli Theatre",
+     "city": "Chattanooga",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-chattanooga-tennessee-04-14-2027/event/1B0065788CFC6740",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T15:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5viZ_bCFwJEo",
+     "name": "ZZ Top",
+     "date": "2027-04-15",
+     "venue": "Graceland Soundstage",
+     "city": "Memphis",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.gracelandlive.com/zztop",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAtv3",
+     "name": "ZZ Top",
+     "date": "2027-04-15",
+     "venue": "Soundstage at Graceland",
+     "city": "Memphis",
+     "state": "TN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAtv3",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAVe_",
+     "name": "ZZ Top (21+ Event)",
+     "date": "2027-04-16",
+     "venue": "The Cove at River Spirit Casino Resort",
+     "city": "Tulsa",
+     "state": "OK",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVe_",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17jZ_9GkDkDPip",
+     "name": "ZZ Top",
+     "date": "2027-04-21",
+     "venue": "Effingham Performance Center",
+     "city": "Effingham",
+     "state": "IL",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-effingham-illinois-04-21-2027/event/0700657EC6EE5B16",
+     "seller": "Ticketmaster",
+     "sale": "2027-01-29T16:00:00Z",
+     "status": "upcoming",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vv17bZ_bGklcWDXc",
+     "name": "ZZ Top",
+     "date": "2027-04-24",
+     "venue": "Treasure Island Resort & Casino",
+     "city": "Welch",
+     "state": "MN",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-welch-minnesota-04-24-2027/event/0600658AEDF7BFAD",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-18T16:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z7r9jZ1AAAV7v",
+     "name": "ZZ Top",
+     "date": "2027-04-27",
+     "venue": "CityAud",
+     "city": "Colorado Springs",
+     "state": "CO",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV7v",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1Av0Z_9GkBSCPYj",
+     "name": "ZZ Top",
+     "date": "2027-04-30",
+     "venue": "The Showroom at Wild Horse Pass",
+     "city": "Chandler",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-chandler-arizona-04-30-2027/event/1900657EB33A5C1C",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1A_Zkp6GkeSWSIw",
+     "name": "ZZ Top | Official Ticket + Hotel Packages",
+     "date": "2027-04-30",
+     "venue": "The Showroom at Wild Horse Pass",
+     "city": "Chandler",
+     "state": "AZ",
+     "country": "US",
+     "url": "https://travel.ticketmaster.com/en-US/tm-event/1900657EB33A5C1C?_uid=2ec5b68a-9d83-4aed-b0bf-f2c4534d2ad8&utm_source=Gila&utm_medium=TM_ADP_ZZ-Top-0430",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-04T17:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "vvG1IZ_9L8aE9Q",
+     "name": "ZZ Top",
+     "date": "2027-05-01",
+     "venue": "Viejas Casino & Resort - Concerts in the Park",
+     "city": "Alpine",
+     "state": "CA",
+     "country": "US",
+     "url": "https://www.ticketmaster.com/zz-top-alpine-california-05-01-2027/event/0A006577D02675DA",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T18:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z698xZC4Z1kxZvVZ9",
+     "name": "ZZ Top",
+     "date": "2027-07-03",
+     "venue": "Falkonersalen",
+     "city": "Frederiksberg",
+     "state": "",
+     "country": "DK",
+     "url": "https://www.ticketmaster.dk/event/zz-top-tickets/880074017?language=en-us",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-14T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "Z698xZG2Z1kFMvUbF",
+     "name": "ZZ TOP, The Hot One",
+     "date": "2027-07-06",
+     "venue": "Lotto Arena Antwerpen",
+     "city": "Merksem (Antwerpen)",
+     "state": "",
+     "country": "BE",
+     "url": "https://www.ticketmaster.be/event/zz-top-the-hot-one-tickets/237076608",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-14T09:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AUZkp7GkdmAl1N",
+     "name": "ZZ Top",
+     "date": "2027-07-08",
+     "venue": "O2 Apollo Manchester",
+     "city": "Manchester",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/zz-top-manchester-08-07-2027/event/36006584EE16B2A3",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T10:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "G5vHZ_br11-92",
+     "name": "ZZ Top",
+     "date": "2027-07-09",
+     "venue": "University of Wolverhampton at The Civic Hall",
+     "city": "Wolverhampton",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/zz-top-wolverhampton-09-07-2027/event/1F0065878A2A15CF",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T10:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    },
+    {
+     "id": "1AUZkp6GkeNTV1b",
+     "name": "ZZ Top",
+     "date": "2027-07-10",
+     "venue": "Eventim Apollo",
+     "city": "London",
+     "state": "",
+     "country": "GB",
+     "url": "https://www.ticketmaster.co.uk/zz-top-london-10-07-2027/event/36006587A3FF4298",
+     "seller": "Ticketmaster",
+     "sale": "2026-12-11T10:00:00Z",
+     "status": "onsale",
+     "just_added": false,
+     "added_at": null
+    }
+   ]
+  }
+ ],
+ "quick_checked_at": "2027-01-02T19:08:29+00:00"
+}
